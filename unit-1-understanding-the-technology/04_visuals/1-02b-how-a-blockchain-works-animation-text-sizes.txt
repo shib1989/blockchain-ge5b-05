@@ -1,0 +1,18 @@
+Text sizes measured on real 1920x1080 frames pulled from the MP4 (his last check 3, 20 Dec 2026).
+font px = font size in pixels (1 pt = 150/72 px at 1920x1080); caps px = measured ink height of one capital
+letter or digit on the video frame (in this font a capital is about 0.73 of the font size).
+
+frame          time s  item                                             pt  font px  char  caps px
+step2-beat1     13.52  step-bar label '1 Genesis' (G)                 15.0     31.2   'G'       23
+step2-beat1     13.52  step-bar label '2 Parts+Hash' (P)              15.0     31.2   'P'       23
+step2-beat1     13.52  grey subtitle (S of SHA-256)                   17.0     35.4   'S'       27
+step2-beat2     19.52  step-bar label '2 Parts+Hash' (P)              15.0     31.2   'P'       23
+step2-beat2     19.52  grey subtitle (S of SHA-256)                   17.0     35.4   'S'       27
+step2-beat2     19.52  step 2 hash line 1: text (R of Riya)           15.0     31.2   'R'       23
+step2-beat2     19.52  step 2 hash line 1: hash (digit 0)             15.0     31.2   '0'       24
+step2-beat2     19.52  step 2 hash line 2: hash (digit 0, red)        15.0     31.2   '0'       24
+step2-beat2     19.52  step 2 heading 'Fingerprint = SHA-256' (F)     16.0     33.3   'F'       25
+step7-mine      65.52  step-bar label '7 Mine' (M)                    15.0     31.2   'M'       23
+step7-mine      65.52  grey subtitle (S of SHA-256)                   17.0     35.4   'S'       27
+recap          112.02  step-bar label '11 Tamper' (T)                 15.0     31.2   'T'       23
+recap          112.02  grey subtitle (digit 1 of '11')                17.0     35.4   '1'       26

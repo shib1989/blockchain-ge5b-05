@@ -1,0 +1,626 @@
+{
+ "read_on": "19 Dec 2026",
+ "facts": [
+  {
+   "key": "eth_sale",
+   "fact": "Ethereum's ether sale (crowd sale): 42 days ending 2 Sep 2014; price started at 2000 ETH per BTC for 14 days, then fell linearly to 1337 ETH per BTC; two endowment pools, each 0.099x the ether sold (early contributors; foundation)",
+   "number": "2000 -> 1337 ETH per BTC; 0.099x + 0.099x",
+   "source": "https://blog.ethereum.org/2014/07/22/launching-the-ether-sale",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "eth_raised",
+   "fact": "Ethereum crowd sale July-August 2014 raised about 31,000 BTC (about USD 18 million then); main network launched (genesis block) 30 July 2015",
+   "number": "31,000 BTC ~ USD 18 million; 30 Jul 2015",
+   "source": "https://ethereum.org/ethereum-history-founder-and-ownership/",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "ey_2017",
+   "fact": "EY study of the top 141 ICOs of 2017 (87% of all ICO money): 86% below listing price, 30% lost substantially all value, only 29% had prototypes or working products (published Oct 2018)",
+   "number": "141; 86%; 30%; 29%",
+   "source": "https://www.ey.com/en_cz/news/2018/10/i-c-o-portfolio-is-down-by-sixty-six-percent-in-the-first-half-according-to-ey-study",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "bitconnect",
+   "fact": "SEC charged BitConnect (1 Sep 2021): an unregistered, fraudulent 'Lending Program' offered from early 2017 to January 2018, promising very high returns from a 'trading bot'; retail investors defrauded of about USD 2 billion (alleged)",
+   "number": "USD 2 billion",
+   "source": "https://www.sec.gov/news/press-release/2021-172",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "sec_dao",
+   "fact": "SEC Report of Investigation (25 July 2017): tokens sold by The DAO were securities; US securities laws apply to such token sales",
+   "number": "25 Jul 2017",
+   "source": "https://www.sec.gov/news/press-release/2017-131",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "dao_numbers",
+   "fact": "The DAO (2016) sold about 1.15 billion DAO Tokens for about 12 million ETH (about USD 150 million); from 17 June 2016 an attacker diverted about 3.6 million ETH (one third); Ethereum hard fork active 20 July 2016",
+   "number": "12 million ETH; USD 150 million; 3.6 million ETH; 17 Jun 2016; 20 Jul 2016",
+   "source": "https://api.iosco.org/library/ico-statements/United%20States%20-%20SEC%20-%20Report%20of%20Investigation%20into%20the%20DAO.pdf",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "finma",
+   "fact": "Swiss regulator FINMA's ICO guidelines (16 Feb 2018) sort tokens into payment tokens (cryptocurrencies), utility tokens (access to an app or service) and asset tokens (like shares, bonds, claims)",
+   "number": "3 types; 16 Feb 2018",
+   "source": "https://www.finma.ch/en/news/2018/02/20180216-mm-ico-wegleitung/",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "vda_tax",
+   "fact": "India: income from transfer of virtual digital assets taxed at 30% (plus surcharge and cess), only cost deductible, losses not set off (sec. 115BBH); 1% TDS on transfers (sec. 194S); Finance Act 2022",
+   "number": "30%; 1% TDS",
+   "source": "https://incometaxindia.gov.in/w/taxation-of-virtual-digital-asset-vda-",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "amb",
+   "fact": "Amazon Managed Blockchain (blockchain as a service) generally available 30 Apr 2019 (Hyperledger Fabric first; Ethereum added later)",
+   "number": "30 Apr 2019",
+   "source": "https://aws.amazon.com/about-aws/whats-new/2019/04/introducing-amazon-managed-blockchain",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "azure_bc",
+   "fact": "Microsoft retired Azure Blockchain Service: customers told to migrate their data by 10 Sep 2021",
+   "number": "10 Sep 2021",
+   "source": "https://azure.microsoft.com/da-dk/solutions/architecture/blockchain-workflow-application/",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "fabric",
+   "fact": "Hyperledger Fabric: open-source system for permissioned blockchains, one of the Hyperledger projects hosted by the Linux Foundation (Androulaki et al., EuroSys 2018)",
+   "number": "permissioned",
+   "source": "https://arxiv.org/abs/1801.10228",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "tradelens",
+   "fact": "Maersk and IBM to discontinue TradeLens (shipping data platform announced 2018): 'full global industry collaboration has not been achieved'; platform offline by end of Q1 2023 (announced 29 Nov 2022)",
+   "number": "2018 -> Q1 2023",
+   "source": "https://www.maersk.com/news/articles/2022/11/29/maersk-and-ibm-to-discontinue-tradelens",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "up_p2p",
+   "fact": "UPPCL launches peer-to-peer (P2P) solar power trading pilot in Lucknow (22 Dec 2020), led by India Smart Grid Forum on Power Ledger software: 12 participants (9 with rooftop solar, 3 buyers); first three months simulated trading",
+   "number": "12 = 9 + 3; 22 Dec 2020",
+   "source": "https://www.powerledger.io/media/uttar-pradesh-power-corporation-limited-launches-first-p2p-solar-power-trading-in-south-asia",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "ddl_p2p",
+   "fact": "Tata Power-DDL live P2P solar energy trading pilot in Delhi (9 Mar 2021) with Power Ledger and ISGF: 65 prosumers and 75 consumers, 140 buildings; trial until June 2021",
+   "number": "65 + 75 = 140; 9 Mar 2021",
+   "source": "https://www.tatapower-ddl.com/pr-details/199/1658486/tata-power-ddl-rolls-out-live-peer-to-peer-(p2p)-solar-energy-trading,-a-first-of-its-kind-pilot-project-in-delhi",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "szabo",
+   "fact": "Nick Szabo named and described smart contracts in his 1994 essay 'Smart Contracts'; his 1997 essay 'Formalizing and Securing Relationships on Public Networks' uses the vending machine as the first, simple example",
+   "number": "1994 (name); 1997 (vending-machine essay)",
+   "source": "Szabo, 'Smart Contracts' (1994): https://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/smart.contracts.html ('Copyright (c) 1994 by Nick Szabo'); Szabo, First Monday 2(9), 1997: https://www.firstmonday.org/ojs/index.php/fm/article/view/548/0",
+   "read": "20 Dec 2026"
+  }
+ ],
+ "L9": {
+  "weavers": 40,
+  "shipments_per_year": 12,
+  "paper_cost_each": 150,
+  "paper_days": 8,
+  "conv_per_shipment": 6000,
+  "conv_year": 72000,
+  "entry_fee": 5,
+  "baas_month": 2500,
+  "plat_days": 1,
+  "plat_per_shipment": 200,
+  "plat_year": 32400,
+  "saving_year": 39600,
+  "exporters": 3,
+  "own_system_year": 90000,
+  "shared_year": 120000,
+  "shared_each": 40000,
+  "breakeven_shipments": 5.17,
+  "py": {
+   "code": "import hashlib\ndef fp(text):            # fingerprint (SHA-256), first 12 characters\n    return hashlib.sha256(text.encode()).hexdigest()[:12]\nentries = [\"Weaver 7: 50 bags made, 12 Aug\",\n           \"Exporter: 50 bags received, 14 Aug\",\n           \"Shop abroad: paid exporter, 30 Aug\"]\nlink = \"0\" * 12          # start of the chain\nfor e in entries:\n    link = fp(link + e)  # each entry is tied to the one before\n    print(e, \"->\", link)\ncopies = {\"co-op\": link, \"exporter\": link, \"shop\": link}\nprint(\"All three copies agree:\", len(set(copies.values())) == 1)",
+   "out": "Weaver 7: 50 bags made, 12 Aug -> 412ba98ae3c3\nExporter: 50 bags received, 14 Aug -> 6cd24f9ca8db\nShop abroad: paid exporter, 30 Aug -> 6e31192b009d\nAll three copies agree: True"
+  },
+  "final_link": "6e31192b009d",
+  "tampered_link": "98bbff91f4e5"
+ },
+ "L10": {
+  "eth_start": 2000,
+  "eth_end": 1337,
+  "eth_days": 42,
+  "eth_flat_days": 14,
+  "btc_per_eth_start": 0.0005,
+  "btc_per_eth_end": 0.000748,
+  "late_premium_pct": 49.6,
+  "endow": 0.099,
+  "buyers_share_pct": 83.5,
+  "endow_share_pct": 16.5,
+  "curve": [
+   [
+    0,
+    2000
+   ],
+   [
+    1,
+    2000
+   ],
+   [
+    2,
+    2000
+   ],
+   [
+    3,
+    2000
+   ],
+   [
+    4,
+    2000
+   ],
+   [
+    5,
+    2000
+   ],
+   [
+    6,
+    2000
+   ],
+   [
+    7,
+    2000
+   ],
+   [
+    8,
+    2000
+   ],
+   [
+    9,
+    2000
+   ],
+   [
+    10,
+    2000
+   ],
+   [
+    11,
+    2000
+   ],
+   [
+    12,
+    2000
+   ],
+   [
+    13,
+    2000
+   ],
+   [
+    14,
+    2000
+   ],
+   [
+    15,
+    1976.3
+   ],
+   [
+    16,
+    1952.6
+   ],
+   [
+    17,
+    1929.0
+   ],
+   [
+    18,
+    1905.3
+   ],
+   [
+    19,
+    1881.6
+   ],
+   [
+    20,
+    1857.9
+   ],
+   [
+    21,
+    1834.2
+   ],
+   [
+    22,
+    1810.6
+   ],
+   [
+    23,
+    1786.9
+   ],
+   [
+    24,
+    1763.2
+   ],
+   [
+    25,
+    1739.5
+   ],
+   [
+    26,
+    1715.9
+   ],
+   [
+    27,
+    1692.2
+   ],
+   [
+    28,
+    1668.5
+   ],
+   [
+    29,
+    1644.8
+   ],
+   [
+    30,
+    1621.1
+   ],
+   [
+    31,
+    1597.5
+   ],
+   [
+    32,
+    1573.8
+   ],
+   [
+    33,
+    1550.1
+   ],
+   [
+    34,
+    1526.4
+   ],
+   [
+    35,
+    1502.8
+   ],
+   [
+    36,
+    1479.1
+   ],
+   [
+    37,
+    1455.4
+   ],
+   [
+    38,
+    1431.7
+   ],
+   [
+    39,
+    1408.0
+   ],
+   [
+    40,
+    1384.4
+   ],
+   [
+    41,
+    1360.7
+   ],
+   [
+    42,
+    1337.0
+   ]
+  ],
+  "ey": {
+   "tracked": 141,
+   "below_listing": 86,
+   "lost_all": 30,
+   "working_product": 29
+  },
+  "coupon_price": 100,
+  "coupons_sold": 500,
+  "coupon_raised": 50000,
+  "cases": [
+   {
+    "price": 2,
+    "sold": 800000,
+    "founders_pct": 20,
+    "supply": 1000000,
+    "raised": 1600000,
+    "founders_tokens": 200000,
+    "founders_paper_value": 400000,
+    "buyer_tokens": 1000,
+    "buyer_pct": 0.1
+   },
+   {
+    "price": 5,
+    "sold": 200000,
+    "founders_pct": 50,
+    "supply": 400000,
+    "raised": 1000000,
+    "founders_tokens": 200000,
+    "founders_paper_value": 1000000,
+    "buyer_tokens": 1000,
+    "buyer_pct": 0.25
+   },
+   {
+    "price": 1,
+    "sold": 1000000,
+    "founders_pct": 0,
+    "supply": 1000000,
+    "raised": 1000000,
+    "founders_tokens": 0,
+    "founders_paper_value": 0,
+    "buyer_tokens": 1000,
+    "buyer_pct": 0.1
+   }
+  ],
+  "main": {
+   "price": 2,
+   "sold": 800000,
+   "founders_pct": 20,
+   "supply": 1000000,
+   "raised": 1600000,
+   "founders_tokens": 200000,
+   "founders_paper_value": 400000,
+   "buyer_tokens": 1000,
+   "buyer_pct": 0.1
+  },
+  "py": {
+   "code": "import re\ndef inr(n):                   # Indian commas: 200000 -> 2,00,000\n    return re.sub(r\"(\\d)(?=(\\d\\d)*\\d{3}$)\", r\"\\1,\", str(n))\nsupply = 10_00_000            # tokens made for the co-op project\nfounders_share = 0.20         # founders keep 20 %\nprice = 2                     # rupees per token\nbalances = {\"founders\": int(supply * founders_share)}\nfor buyer, n in [(\"Buyer A\", 5_000), (\"Buyer B\", 1_000)]:\n    balances[buyer] = n       # tokens sold to each buyer\nsold = sum(n for who, n in balances.items() if who != \"founders\")\nprint(\"Money raised: Rs\", inr(sold * price))\nfor who, n in balances.items():\n    print(f\"{who:9s}{inr(n):>9s} tokens = {100 * n / supply:5.2f} % of all\")",
+   "out": "Money raised: Rs 12,000\nfounders  2,00,000 tokens = 20.00 % of all\nBuyer A      5,000 tokens =  0.50 % of all\nBuyer B      1,000 tokens =  0.10 % of all"
+  }
+ },
+ "L11": {
+  "bags": 500,
+  "bag_price": 100,
+  "amount": 50000,
+  "buyer_start": 80000,
+  "deadline_day": 10,
+  "ship_day": 3,
+  "confirm_day": 6,
+  "deal": "Buyer pays Ganga Jute Co-op Rs 50000 for 500 bags; ship by day 10",
+  "deal_hash": "90a2db42ae243a45",
+  "deal_hash_full": "90a2db42ae243a4573e3a9643d4e795bba91d997669674ee8b0c168c1d1fbe96",
+  "deal_bad": "Buyer pays Ganga Jute Co-op Rs 5000 for 500 bags; ship by day 10",
+  "deal_bad_hash": "5d957f2d69e82449",
+  "path_ok": [
+   [
+    "agree",
+    0,
+    "AGREED",
+    {
+     "buyer": 80000,
+     "co-op": 0,
+     "contract": 0
+    },
+    "terms agreed"
+   ],
+   [
+    "hash",
+    0,
+    "AGREED",
+    {
+     "buyer": 80000,
+     "co-op": 0,
+     "contract": 0
+    },
+    "fingerprint 90a2db42ae243a45"
+   ],
+   [
+    "lock",
+    1,
+    "LOCKED",
+    {
+     "buyer": 30000,
+     "co-op": 0,
+     "contract": 50000
+    },
+    "money locked"
+   ],
+   [
+    "ship",
+    3,
+    "SHIPPED",
+    {
+     "buyer": 30000,
+     "co-op": 0,
+     "contract": 50000
+    },
+    "bags shipped"
+   ],
+   [
+    "grab",
+    4,
+    "SHIPPED",
+    {
+     "buyer": 30000,
+     "co-op": 0,
+     "contract": 50000
+    },
+    "early withdrawal rejected"
+   ],
+   [
+    "confirm",
+    6,
+    "CONFIRMED",
+    {
+     "buyer": 30000,
+     "co-op": 0,
+     "contract": 50000
+    },
+    "buyer confirms"
+   ],
+   [
+    "pay",
+    6,
+    "PAID",
+    {
+     "buyer": 30000,
+     "co-op": 50000,
+     "contract": 0
+    },
+    "paid to co-op"
+   ]
+  ],
+  "path_refund": [
+   [
+    "agree",
+    0,
+    "AGREED",
+    {
+     "buyer": 80000,
+     "co-op": 0,
+     "contract": 0
+    },
+    "terms agreed"
+   ],
+   [
+    "hash",
+    0,
+    "AGREED",
+    {
+     "buyer": 80000,
+     "co-op": 0,
+     "contract": 0
+    },
+    "fingerprint 90a2db42ae243a45"
+   ],
+   [
+    "lock",
+    1,
+    "LOCKED",
+    {
+     "buyer": 30000,
+     "co-op": 0,
+     "contract": 50000
+    },
+    "money locked"
+   ],
+   [
+    "noship",
+    10,
+    "LOCKED",
+    {
+     "buyer": 30000,
+     "co-op": 0,
+     "contract": 50000
+    },
+    "nothing shipped"
+   ],
+   [
+    "deadline",
+    11,
+    "EXPIRED",
+    {
+     "buyer": 30000,
+     "co-op": 0,
+     "contract": 50000
+    },
+    "deadline passed"
+   ],
+   [
+    "refund",
+    11,
+    "REFUNDED",
+    {
+     "buyer": 80000,
+     "co-op": 0,
+     "contract": 0
+    },
+    "refund to buyer"
+   ]
+  ],
+  "py": {
+   "code": "import hashlib\ndeal = \"Buyer pays Ganga Jute Co-op Rs 50000 for 500 bags; ship by day 10\"\nprint(\"Deal fingerprint:\", hashlib.sha256(deal.encode()).hexdigest()[:16])\nwallet = {\"buyer\": 80_000, \"co-op\": 0, \"contract\": 0}\ndef move(src, dst, amount):          # one transfer, nothing else\n    wallet[src] -= amount; wallet[dst] += amount\nmove(\"buyer\", \"contract\", 50_000); state = \"LOCKED\"\nshipped_day, confirmed, deadline = 3, True, 10\nif shipped_day <= deadline and confirmed:\n    move(\"contract\", \"co-op\", 50_000); state = \"PAID\"\nelse:\n    move(\"contract\", \"buyer\", 50_000); state = \"REFUNDED\"\nprint(state, wallet)",
+   "out": "Deal fingerprint: 90a2db42ae243a45\nPAID {'buyer': 30000, 'co-op': 50000, 'contract': 0}"
+  },
+  "kwh": 5,
+  "p2p_price": 6,
+  "grid_buy": 8,
+  "grid_export": 3,
+  "buyer_saves": 10,
+  "seller_extra": 15,
+  "dao": {
+   "raised_eth_m": 12,
+   "raised_usd_m": 150,
+   "drained_eth_m": 3.6,
+   "share": "1/3",
+   "attack": "17 Jun 2016",
+   "fork": "20 Jul 2016",
+   "sec": "25 Jul 2017"
+  },
+  "up": {
+   "total": 12,
+   "prosumers": 9,
+   "buyers": 3
+  },
+  "ddl": {
+   "prosumers": 65,
+   "consumers": 75,
+   "buildings": 140
+  }
+ },
+ "L12": {
+  "questions": [
+   "Many parties write to the record?",
+   "No middle party all of them trust?",
+   "A shared, tamper-evident record is needed?",
+   "Rules can be written as if-then?",
+   "Partners will join and share the cost?",
+   "Legal and token rights are clear?"
+  ],
+  "ideas": {
+   "Jute escrow + origin ledger": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "Jute co-op ICO": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "SKF certificate check": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  "gates": 3,
+  "scores": {
+   "Jute escrow + origin ledger": 6,
+   "Jute co-op ICO": 3,
+   "SKF certificate check": 2
+  },
+  "gates_pass": {
+   "Jute escrow + origin ledger": true,
+   "Jute co-op ICO": false,
+   "SKF certificate check": false
+  },
+  "verdicts": {
+   "Jute escrow + origin ledger": "pilot it",
+   "Jute co-op ICO": "use a normal database",
+   "SKF certificate check": "use a normal database"
+  },
+  "py": {
+   "code": "answers = {   # 1 = yes, 0 = no, for the six canvas questions\n    \"Jute escrow + origin ledger\": [1, 1, 1, 1, 1, 1],\n    \"Jute co-op ICO\":              [0, 1, 1, 1, 0, 0],\n    \"SKF certificate check\":       [0, 0, 1, 0, 0, 1],\n}\nfor idea, yes in answers.items():\n    score = sum(yes)                 # count the yes answers\n    if 0 in yes[:3]:                 # questions 1-3 are gates\n        advice = \"use a normal database\"\n    elif score >= 5: advice = \"pilot it\"\n    else:            advice = \"small test first\"\n    print(f\"{idea:28s} {score}/6  {advice}\")",
+   "out": "Jute escrow + origin ledger  6/6  pilot it\nJute co-op ICO               3/6  use a normal database\nSKF certificate check        2/6  use a normal database"
+  }
+ }
+}

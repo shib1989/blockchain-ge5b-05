@@ -1,0 +1,588 @@
+{
+ "target": "000",
+ "header_format": "block i | prev <64 hex> | time <time> | root <64 hex> | target 000 | nonce n",
+ "people": {
+  "Riya": {
+   "private": "2aaca7eb506afd8dfa591befffcd6f0a7b9ce53813c3a7379d6f1c22487e4f99",
+   "public": "0300a46776da6c9fe591ea0264dc764513712ae2cac1d1d4d1f992b7b748fe0b01",
+   "address": "87ba8517aa"
+  },
+  "Arif": {
+   "private": "8ad133805b0c93076cc3bf1443be4c41e5cb0c8be7b59bfd597c394a6aadd856",
+   "public": "033f37dd68d16d062f10842832e59e907fef83d36907245fbb65265b9536e2ce62",
+   "address": "90397b66be"
+  },
+  "Mina": {
+   "private": "fd8abaa99af1f1acedbc594ebb85a38bd20acfe8a0f8f854c2f960bed68c0706",
+   "public": "02cdf50937c7399c4302d169e18809dc38889985185d790801a4bb6a05389220c1",
+   "address": "1c652e5f29"
+  },
+  "Tapan": {
+   "private": "8fdaf06139d7313aebe095eb726ff1f4fc1f82eee79dd55c183a7509dd58168f",
+   "public": "0398fa1dc9a830e0b3627e838dc9da95f129bccb7c7a2e0d488a0aef5a3bb6dd8e",
+   "address": "128f16f908"
+  }
+ },
+ "hash_demo": {
+  "a": "Riya pays Arif 500",
+  "b": "Riya pays Arif 501",
+  "ha": "0d6c2ab5562d123438fa943b2a4bdfa188756f8756420e1471b71d94fcd2b82c",
+  "hb": "a033ec8a9b248dc5f850a007fbcb2d1ca7cba1ce53e67f239585f3af24c2536b",
+  "changed": 59
+ },
+ "sign_demo": {
+  "msg": "Riya pays Arif 500",
+  "sig": "304402204d94f092739cfe597b4064766906c70079ccb5e094c1ec46f6da361a8691365202202b5f57bcf75e1bbc207e70eb5df54d2627d7366ff9e68d9ff4639bf4e62d03b7",
+  "sig_bytes": 70,
+  "ok_same": true,
+  "changed_msg": "Riya pays Arif 5000",
+  "ok_changed": false,
+  "ok_wrong_key": false
+ },
+ "sigs": {
+  "Riya pays Arif 500": "304402204d94f092739cfe597b4064766906c70079ccb5e094c1ec46f6da361a8691365202202b5f57bcf75e1bbc207e70eb5df54d2627d7366ff9e68d9ff4639bf4e62d03b7",
+  "Arif pays Mina 200": "3044022076951fcd231a4a5d2bdc30746fec69e2211ccc28a0ea43766fdab41614e87ac502207d6c6efe80a86f87a82140659ca9d2309a97ff88257d58ad8b0917d2a82b6c46",
+  "Mina pays Tapan 100": "3046022100aadb8f18b8840718a1c86631075cd7658905ddca8248f6b4067adfe63a18c7da0221008b491d62804a8cf0e68a03007375a2f0b2d96cc1b8023003e6307e75577a8107",
+  "Tapan pays Riya 50": "3046022100e537313a35e6e246f6abe89a11bd2df614a6b7a1443e72bcbd01b488d02c81ad022100ebf5aa1c174bfc9898511a9e1bc720143ee938e36913a57765b704eb0a94f008",
+  "Riya pays Mina 30": "304402203cf6f938b48efc624bb8485812a5848c756f4b2d7cf49b1f36e0e2ab65f6facc02201fcd0e4e2b2dfbacc7db2264bd116adad8e82d8a3e800f1f799e6d69690d75d0",
+  "Arif pays Tapan 100": "304402207edd26e1ef28d7f2e2a4a746a2fef5c4376c0732cc6aa5cb9e2e13d2bbb942fc02200281f3ac2e9d8c446cb12987394b523dbebd13b624b3e7702797e5d848b01991",
+  "Mina pays Riya 20": "304602210089c0d03c11c14e6c5965ce6354ab75cd99222c745a166fe6fa22b1e2625bace7022100d989f7e093cbf2516bd079aae546258c87bfcd1a19348ca0540ee75934e3ecaa"
+ },
+ "pool": [
+  "Riya pays Arif 500",
+  "Arif pays Mina 200",
+  "Mina pays Tapan 100",
+  "Tapan pays Riya 50",
+  "Riya pays Mina 30"
+ ],
+ "genesis": {
+  "i": 0,
+  "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+  "time": "2026-12-20 09:50",
+  "txs": [
+   "new coins to Riya 1000"
+  ],
+  "root": "835541094c127e71a84fa35d282fa7a728939cd0b7e3b6b7ff5aa0e1a52a2295",
+  "tree": [
+   [
+    "835541094c127e71a84fa35d282fa7a728939cd0b7e3b6b7ff5aa0e1a52a2295"
+   ]
+  ],
+  "nonce": 566,
+  "tries": 567,
+  "hash": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+  "header": "block 0 | prev 0000000000000000000000000000000000000000000000000000000000000000 | time 2026-12-20 09:50 | root 835541094c127e71a84fa35d282fa7a728939cd0b7e3b6b7ff5aa0e1a52a2295 | target 000 | nonce 566",
+  "first_tries": [
+   {
+    "nonce": 0,
+    "hash": "80bcf81acd5e5c3371688cb87d47da34818613308576482f12e3300c32e9b717"
+   },
+   {
+    "nonce": 1,
+    "hash": "83caf0480ad2e080aaea5505a94bce40322c2b142bced1c8536e0212e6b0c0bd"
+   },
+   {
+    "nonce": 2,
+    "hash": "7f27eb5380d5258924d34f5aa72d7ea61fc9c79af3a6041304dbbe13fd97d71a"
+   },
+   {
+    "nonce": 3,
+    "hash": "be869884dcf045a00b5c458e73faccff4c42575a9c3da9a2390f51977524e05d"
+   }
+  ]
+ },
+ "b1": {
+  "i": 1,
+  "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+  "time": "2026-12-20 10:00",
+  "txs": [
+   "Riya pays Arif 500",
+   "Arif pays Mina 200",
+   "Mina pays Tapan 100",
+   "Tapan pays Riya 50"
+  ],
+  "root": "0c34ea6081c1a08051ea4dff58522ae627882498025d5e9b7ae55eb370f67690",
+  "tree": [
+   [
+    "0d6c2ab5562d123438fa943b2a4bdfa188756f8756420e1471b71d94fcd2b82c",
+    "6668fa187e2dc977feb6376cff45e81bb3478e352e3d05b7d7545da553b4acf0",
+    "c77c618651f8f75b72731eb6439a577f6c663d53358ddc9772723348ae587da5",
+    "6ae7fa4654754b2d5572b86d549a3c9e4d632f8475613bc0bac82012b31e423d"
+   ],
+   [
+    "3ac4394f7cc639bab69ce4b422dfb82e657d90e6809d8b3137cff82a736fd031",
+    "b62a535da9c859084a49eb824116df3007051a56b1a66d134d3f6b4ae8b48f8a"
+   ],
+   [
+    "0c34ea6081c1a08051ea4dff58522ae627882498025d5e9b7ae55eb370f67690"
+   ]
+  ],
+  "nonce": 1619,
+  "tries": 1620,
+  "hash": "0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec",
+  "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root 0c34ea6081c1a08051ea4dff58522ae627882498025d5e9b7ae55eb370f67690 | target 000 | nonce 1619",
+  "first_tries": [
+   {
+    "nonce": 0,
+    "hash": "2ba5826271ee7c0c4114fc425956d5b1774ebe12f4efedceac606d5555c09b80"
+   },
+   {
+    "nonce": 1,
+    "hash": "c17445b9bee7090b1c0b49690d8e3cf096759803cb0d6a43d89814dea236bec9"
+   },
+   {
+    "nonce": 2,
+    "hash": "99d6abadc9deaf05f7d744a4a2a3dd49198708911d62748729c5ab0363461f39"
+   },
+   {
+    "nonce": 3,
+    "hash": "e74bb846f9cf019c7c613b7f299c87ab630297bb30e338d782daf1630a506417"
+   }
+  ]
+ },
+ "b1b": {
+  "i": 1,
+  "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+  "time": "2026-12-20 10:00",
+  "txs": [
+   "Riya pays Arif 500",
+   "Riya pays Mina 30"
+  ],
+  "root": "e398deb66ec34f60193fcc3bcaa475d4656f2f1c682f4145e47f573af355a2df",
+  "tree": [
+   [
+    "0d6c2ab5562d123438fa943b2a4bdfa188756f8756420e1471b71d94fcd2b82c",
+    "4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05"
+   ],
+   [
+    "e398deb66ec34f60193fcc3bcaa475d4656f2f1c682f4145e47f573af355a2df"
+   ]
+  ],
+  "nonce": 539,
+  "tries": 540,
+  "hash": "000131dd9c48e0f8b40fc39dbacfd57449150510584171ff04b2ad3acecfafb7",
+  "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root e398deb66ec34f60193fcc3bcaa475d4656f2f1c682f4145e47f573af355a2df | target 000 | nonce 539",
+  "first_tries": [
+   {
+    "nonce": 0,
+    "hash": "ddf46e801d7ab8dfee61a7b3713de3df55e4333add7d11ba89241f3606c38fa6"
+   },
+   {
+    "nonce": 1,
+    "hash": "17f49e16ebab0fc26defac479e9b028fe97eefd70f5ff5347e371f55a376377d"
+   },
+   {
+    "nonce": 2,
+    "hash": "a977eb922930ccd92de57d2274f5b2bd6bbbc0d1b3f3edc4f5a44329ccbe2c09"
+   },
+   {
+    "nonce": 3,
+    "hash": "4ad888906981c8b3582e35f46a16bd009be897fc505a59bee73f00eb0695d45c"
+   }
+  ]
+ },
+ "b2": {
+  "i": 2,
+  "prev": "0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec",
+  "time": "2026-12-20 10:10",
+  "txs": [
+   "Arif pays Tapan 100",
+   "Mina pays Riya 20"
+  ],
+  "root": "1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b",
+  "tree": [
+   [
+    "757516fa0b907339e37fdadb96a6b5f39267f5ccfd4d6f1c250af28a2c42eb3d",
+    "46348fcd24d0c8324ca509758d4de308a9600bddf2fac8d0fdb9bb02fb43070e"
+   ],
+   [
+    "1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b"
+   ]
+  ],
+  "nonce": 3190,
+  "tries": 3191,
+  "hash": "000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2",
+  "header": "block 2 | prev 0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec | time 2026-12-20 10:10 | root 1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b | target 000 | nonce 3190",
+  "first_tries": [
+   {
+    "nonce": 0,
+    "hash": "74d980cbb69a21b7351b10b55529042cba2c4672860cacef8359c2bae2c950e4"
+   },
+   {
+    "nonce": 1,
+    "hash": "715b025b1b736735018214701d6209605fbcb7e8cca8504469c4d87aab241207"
+   },
+   {
+    "nonce": 2,
+    "hash": "0e7e277a0bc9cd4d50f8497686a09a1254674734d05552dfc0e5b97076937874"
+   },
+   {
+    "nonce": 3,
+    "hash": "acd407ef7626bc251ef621d3e14f335dac66dacd7cdccf6de210dac3fc4e85ec"
+   }
+  ]
+ },
+ "b3": {
+  "i": 3,
+  "prev": "000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2",
+  "time": "2026-12-20 10:20",
+  "txs": [
+   "Riya pays Mina 30"
+  ],
+  "root": "4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05",
+  "tree": [
+   [
+    "4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05"
+   ]
+  ],
+  "nonce": 571,
+  "tries": 572,
+  "hash": "000010373a3de9b227c1a3241e1a501d77d908262c3d6e27c72858e7b70d8e19",
+  "header": "block 3 | prev 000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2 | time 2026-12-20 10:20 | root 4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05 | target 000 | nonce 571",
+  "first_tries": [
+   {
+    "nonce": 0,
+    "hash": "70b71053eaa99a190bb7ba1d9e9e20c3b9632105933a9bc18fede8353deaf32d"
+   },
+   {
+    "nonce": 1,
+    "hash": "70d19aae8e646c1187a894dd5a8326890c13a136c0c6b140e1e9805102e83ac8"
+   },
+   {
+    "nonce": 2,
+    "hash": "b284a9fe664401ef4559e2dacb2995b049b8eb310224ef9e4e9de3224bea0899"
+   },
+   {
+    "nonce": 3,
+    "hash": "4dc1fc7f3fae67fe10e2d6651681a240e9c68b16b213f920345230d6d241fc8a"
+   }
+  ]
+ },
+ "balances_after_genesis": {
+  "Riya": 1000,
+  "Arif": 0,
+  "Mina": 0,
+  "Tapan": 0
+ },
+ "order_b1": [
+  {
+   "tx": "Arif pays Mina 200",
+   "paid_by_earlier": "Riya pays Arif 500",
+   "balance_before": 500
+  },
+  {
+   "tx": "Mina pays Tapan 100",
+   "paid_by_earlier": "Arif pays Mina 200",
+   "balance_before": 200
+  },
+  {
+   "tx": "Tapan pays Riya 50",
+   "paid_by_earlier": "Mina pays Tapan 100",
+   "balance_before": 100
+  }
+ ],
+ "balances_after_b1": {
+  "Riya": 550,
+  "Arif": 300,
+  "Mina": 100,
+  "Tapan": 50
+ },
+ "balances_after_b2": {
+  "Riya": 570,
+  "Arif": 200,
+  "Mina": 80,
+  "Tapan": 150
+ },
+ "replay_b1": [
+  {
+   "tx": "new coins to Riya 1000",
+   "after": {
+    "Riya": 1000,
+    "Arif": 0,
+    "Mina": 0,
+    "Tapan": 0
+   }
+  },
+  {
+   "tx": "Riya pays Arif 500",
+   "after": {
+    "Riya": 500,
+    "Arif": 500,
+    "Mina": 0,
+    "Tapan": 0
+   }
+  },
+  {
+   "tx": "Arif pays Mina 200",
+   "after": {
+    "Riya": 500,
+    "Arif": 300,
+    "Mina": 200,
+    "Tapan": 0
+   }
+  },
+  {
+   "tx": "Mina pays Tapan 100",
+   "after": {
+    "Riya": 500,
+    "Arif": 300,
+    "Mina": 100,
+    "Tapan": 100
+   }
+  },
+  {
+   "tx": "Tapan pays Riya 50",
+   "after": {
+    "Riya": 550,
+    "Arif": 300,
+    "Mina": 100,
+    "Tapan": 50
+   }
+  }
+ ],
+ "fake": {
+  "tx": "Arif pays Tapan 300",
+  "sig": "3045022100cdc863a806ff6165118a38da6df5ae0abab3291410decdba8de0a9a3bab10ffe022049d7a69cb0ef2f7ac326c1cac963a24ad56cc1fe435077d639355de9325d8b9b",
+  "signed_by": "Tapan",
+  "checked_with": "Arif",
+  "ok": false,
+  "nonce": 646,
+  "hash": "00023e2ad7e6d612268cce6af1ab332f3091b2f1acc084695554e38b4a28d3d3",
+  "root": "91650058f2f009014d16f84f4a33bc56eab2e59cd29d18d846546010a6d71575",
+  "tries": 647,
+  "txs": [
+   "Riya pays Arif 500",
+   "Arif pays Tapan 300",
+   "Mina pays Tapan 100",
+   "Tapan pays Riya 50"
+  ],
+  "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+  "time": "2026-12-20 10:00",
+  "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root 91650058f2f009014d16f84f4a33bc56eab2e59cd29d18d846546010a6d71575 | target 000 | nonce 646"
+ },
+ "tamper": {
+  "txs": [
+   "Riya pays Arif 5000",
+   "Arif pays Mina 200",
+   "Mina pays Tapan 100",
+   "Tapan pays Riya 50"
+  ],
+  "root": "e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816",
+  "hash": "e62067a294af39de7db0122e1cc5914a3fb3073e10c235e4c39d7e0fe0f2f834",
+  "sig_ok": false,
+  "redo": [
+   {
+    "i": 1,
+    "nonce": 8544,
+    "tries": 8545,
+    "hash": "000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21",
+    "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+    "time": "2026-12-20 10:00",
+    "txs": [
+     "Riya pays Arif 5000",
+     "Arif pays Mina 200",
+     "Mina pays Tapan 100",
+     "Tapan pays Riya 50"
+    ],
+    "root": "e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816",
+    "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816 | target 000 | nonce 8544"
+   },
+   {
+    "i": 2,
+    "nonce": 850,
+    "tries": 851,
+    "hash": "00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9",
+    "prev": "000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21",
+    "time": "2026-12-20 10:10",
+    "txs": [
+     "Arif pays Tapan 100",
+     "Mina pays Riya 20"
+    ],
+    "root": "1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b",
+    "header": "block 2 | prev 000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21 | time 2026-12-20 10:10 | root 1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b | target 000 | nonce 850"
+   },
+   {
+    "i": 3,
+    "nonce": 6790,
+    "tries": 6791,
+    "hash": "0000cd9f83df74066b4778c07df6a1bf9d99eae8633cbbaf3751fb1652c72e14",
+    "prev": "00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9",
+    "time": "2026-12-20 10:20",
+    "txs": [
+     "Riya pays Mina 30"
+    ],
+    "root": "4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05",
+    "header": "block 3 | prev 00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9 | time 2026-12-20 10:20 | root 4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05 | target 000 | nonce 6790"
+   }
+  ],
+  "redo_total": 16187,
+  "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816 | target 000 | nonce 1619",
+  "nonce": 1619,
+  "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+  "time": "2026-12-20 10:00"
+ },
+ "facts": [
+  {
+   "fact": "Bitcoin's genesis block was mined on 3 January 2009 (by Satoshi Nakamoto, the pen-name)",
+   "source": "https://en.bitcoin.it/wiki/Genesis_block",
+   "read": "please check"
+  }
+ ],
+ "all_blocks": [
+  {
+   "label": "block 0 (genesis)",
+   "i": 0,
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "time": "2026-12-20 09:50",
+   "txs": [
+    "new coins to Riya 1000"
+   ],
+   "root": "835541094c127e71a84fa35d282fa7a728939cd0b7e3b6b7ff5aa0e1a52a2295",
+   "nonce": 566,
+   "tries": 567,
+   "header": "block 0 | prev 0000000000000000000000000000000000000000000000000000000000000000 | time 2026-12-20 09:50 | root 835541094c127e71a84fa35d282fa7a728939cd0b7e3b6b7ff5aa0e1a52a2295 | target 000 | nonce 566",
+   "hash": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b"
+  },
+  {
+   "label": "block 1 (miner A, kept in the chain)",
+   "i": 1,
+   "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+   "time": "2026-12-20 10:00",
+   "txs": [
+    "Riya pays Arif 500",
+    "Arif pays Mina 200",
+    "Mina pays Tapan 100",
+    "Tapan pays Riya 50"
+   ],
+   "root": "0c34ea6081c1a08051ea4dff58522ae627882498025d5e9b7ae55eb370f67690",
+   "nonce": 1619,
+   "tries": 1620,
+   "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root 0c34ea6081c1a08051ea4dff58522ae627882498025d5e9b7ae55eb370f67690 | target 000 | nonce 1619",
+   "hash": "0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec"
+  },
+  {
+   "label": "block 1 (miner B, rival; loses the fork)",
+   "i": 1,
+   "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+   "time": "2026-12-20 10:00",
+   "txs": [
+    "Riya pays Arif 500",
+    "Riya pays Mina 30"
+   ],
+   "root": "e398deb66ec34f60193fcc3bcaa475d4656f2f1c682f4145e47f573af355a2df",
+   "nonce": 539,
+   "tries": 540,
+   "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root e398deb66ec34f60193fcc3bcaa475d4656f2f1c682f4145e47f573af355a2df | target 000 | nonce 539",
+   "hash": "000131dd9c48e0f8b40fc39dbacfd57449150510584171ff04b2ad3acecfafb7"
+  },
+  {
+   "label": "block 2 (on miner A's block 1)",
+   "i": 2,
+   "prev": "0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec",
+   "time": "2026-12-20 10:10",
+   "txs": [
+    "Arif pays Tapan 100",
+    "Mina pays Riya 20"
+   ],
+   "root": "1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b",
+   "nonce": 3190,
+   "tries": 3191,
+   "header": "block 2 | prev 0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec | time 2026-12-20 10:10 | root 1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b | target 000 | nonce 3190",
+   "hash": "000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2"
+  },
+  {
+   "label": "block 3 (honest chain grows)",
+   "i": 3,
+   "prev": "000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2",
+   "time": "2026-12-20 10:20",
+   "txs": [
+    "Riya pays Mina 30"
+   ],
+   "root": "4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05",
+   "nonce": 571,
+   "tries": 572,
+   "header": "block 3 | prev 000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2 | time 2026-12-20 10:20 | root 4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05 | target 000 | nonce 571",
+   "hash": "000010373a3de9b227c1a3241e1a501d77d908262c3d6e27c72858e7b70d8e19"
+  },
+  {
+   "label": "fake block 1 (cheat: Arif pays Tapan 300, signed by Tapan)",
+   "i": 1,
+   "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+   "time": "2026-12-20 10:00",
+   "txs": [
+    "Riya pays Arif 500",
+    "Arif pays Tapan 300",
+    "Mina pays Tapan 100",
+    "Tapan pays Riya 50"
+   ],
+   "root": "91650058f2f009014d16f84f4a33bc56eab2e59cd29d18d846546010a6d71575",
+   "nonce": 646,
+   "tries": 647,
+   "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root 91650058f2f009014d16f84f4a33bc56eab2e59cd29d18d846546010a6d71575 | target 000 | nonce 646",
+   "hash": "00023e2ad7e6d612268cce6af1ab332f3091b2f1acc084695554e38b4a28d3d3"
+  },
+  {
+   "label": "tampered block 1 (500 -> 5000, old nonce kept; NOT valid)",
+   "i": 1,
+   "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+   "time": "2026-12-20 10:00",
+   "txs": [
+    "Riya pays Arif 5000",
+    "Arif pays Mina 200",
+    "Mina pays Tapan 100",
+    "Tapan pays Riya 50"
+   ],
+   "root": "e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816",
+   "nonce": 1619,
+   "tries": null,
+   "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816 | target 000 | nonce 1619",
+   "hash": "e62067a294af39de7db0122e1cc5914a3fb3073e10c235e4c39d7e0fe0f2f834"
+  },
+  {
+   "label": "redo block 1 (tampered payments, mined again)",
+   "i": 1,
+   "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+   "time": "2026-12-20 10:00",
+   "txs": [
+    "Riya pays Arif 5000",
+    "Arif pays Mina 200",
+    "Mina pays Tapan 100",
+    "Tapan pays Riya 50"
+   ],
+   "root": "e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816",
+   "nonce": 8544,
+   "tries": 8545,
+   "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816 | target 000 | nonce 8544",
+   "hash": "000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21"
+  },
+  {
+   "label": "redo block 2 (on the redone block 1)",
+   "i": 2,
+   "prev": "000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21",
+   "time": "2026-12-20 10:10",
+   "txs": [
+    "Arif pays Tapan 100",
+    "Mina pays Riya 20"
+   ],
+   "root": "1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b",
+   "nonce": 850,
+   "tries": 851,
+   "header": "block 2 | prev 000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21 | time 2026-12-20 10:10 | root 1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b | target 000 | nonce 850",
+   "hash": "00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9"
+  },
+  {
+   "label": "redo block 3 (on the redone block 2)",
+   "i": 3,
+   "prev": "00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9",
+   "time": "2026-12-20 10:20",
+   "txs": [
+    "Riya pays Mina 30"
+   ],
+   "root": "4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05",
+   "nonce": 6790,
+   "tries": 6791,
+   "header": "block 3 | prev 00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9 | time 2026-12-20 10:20 | root 4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05 | target 000 | nonce 6790",
+   "hash": "0000cd9f83df74066b4778c07df6a1bf9d99eae8633cbbaf3751fb1652c72e14"
+  }
+ ]
+}

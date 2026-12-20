@@ -1,0 +1,10 @@
+case 1 (price 2, sold 800000, founders 20%)
+  JS     raised 1600000 supply 1000000 founders 200000 value 400000 buyer 0.1%
+  Python raised 1600000 supply 1000000 founders 200000 value 400000 buyer 0.1%
+case 2 (price 5, sold 200000, founders 50%)
+  JS     raised 1000000 supply 400000 founders 200000 value 1000000 buyer 0.25%
+  Python raised 1000000 supply 400000 founders 200000 value 1000000 buyer 0.25%
+case 3 (price 1, sold 1000000, founders 0%)
+  JS     raised 1000000 supply 1000000 founders 0 value 0 buyer 0.1%
+  Python raised 1000000 supply 1000000 founders 0 value 0 buyer 0.1%
+MATCH

@@ -1,0 +1,10 @@
+example co-op, after actions:
+  JS     net 250000 payback 2.4000 NPV 347696.69 score 65 max risk 10 -> GO
+  Python net 250000 payback 2.4000 NPV 347696.69 score 65 max risk 10 -> GO
+example co-op, before actions:
+  JS     net 250000 payback 2.4000 NPV 347696.69 score 65 max risk 16 -> PILOT FIRST
+  Python net 250000 payback 2.4000 NPV 347696.69 score 65 max risk 16 -> PILOT FIRST
+no price premium, risky:
+  JS     net 10000 payback 60.0000 NPV -562092.13 score 44 max risk 16 -> NO-GO
+  Python net 10000 payback 60.0000 NPV -562092.13 score 44 max risk 16 -> NO-GO
+MATCH

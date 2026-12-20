@@ -1,0 +1,29 @@
+3-11 smart-contract escrow animation: numbers on screen (recomputed by make_escrow_animation.py numbers)
+
+Deal text: Buyer pays Ganga Jute Co-op Rs 50000 for 500 bags; ship by day 10
+SHA-256 (first 16 hex): 90a2db42ae243a45
+Full SHA-256: 90a2db42ae243a4573e3a9643d4e795bba91d997669674ee8b0c168c1d1fbe96
+Changed deal: Buyer pays Ganga Jute Co-op Rs 5000 for 500 bags; ship by day 10
+SHA-256 (first 16 hex): 5d957f2d69e82449
+
+Order: 500 bags x Rs 100 = Rs 50000; buyer starts with Rs 80000; deadline day 10
+
+Path 1 (shipped and confirmed):
+  agree     day  0  AGREED    {'buyer': 80000, 'co-op': 0, 'contract': 0}  (terms agreed)
+  hash      day  0  AGREED    {'buyer': 80000, 'co-op': 0, 'contract': 0}  (fingerprint 90a2db42ae243a45)
+  lock      day  1  LOCKED    {'buyer': 30000, 'co-op': 0, 'contract': 50000}  (money locked)
+  ship      day  3  SHIPPED   {'buyer': 30000, 'co-op': 0, 'contract': 50000}  (bags shipped)
+  grab      day  4  SHIPPED   {'buyer': 30000, 'co-op': 0, 'contract': 50000}  (early withdrawal rejected)
+  confirm   day  6  CONFIRMED {'buyer': 30000, 'co-op': 0, 'contract': 50000}  (buyer confirms)
+  pay       day  6  PAID      {'buyer': 30000, 'co-op': 50000, 'contract': 0}  (paid to co-op)
+
+Path 2 (nothing shipped):
+  agree     day  0  AGREED    {'buyer': 80000, 'co-op': 0, 'contract': 0}  (terms agreed)
+  hash      day  0  AGREED    {'buyer': 80000, 'co-op': 0, 'contract': 0}  (fingerprint 90a2db42ae243a45)
+  lock      day  1  LOCKED    {'buyer': 30000, 'co-op': 0, 'contract': 50000}  (money locked)
+  noship    day 10  LOCKED    {'buyer': 30000, 'co-op': 0, 'contract': 50000}  (nothing shipped)
+  deadline  day 11  EXPIRED   {'buyer': 30000, 'co-op': 0, 'contract': 50000}  (deadline passed)
+  refund    day 11  REFUNDED  {'buyer': 80000, 'co-op': 0, 'contract': 0}  (refund to buyer)
+
+Check: total money is Rs 80000 at every step (never made or lost).
+Length: 76 s, 10 steps + recap

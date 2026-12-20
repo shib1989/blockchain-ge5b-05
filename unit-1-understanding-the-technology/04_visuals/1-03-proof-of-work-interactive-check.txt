@@ -1,0 +1,19 @@
+input: Riya pays Arif 500
+  python: 0d6c2ab5562d123438fa943b2a4bdfa188756f8756420e1471b71d94fcd2b82c
+  js:     0d6c2ab5562d123438fa943b2a4bdfa188756f8756420e1471b71d94fcd2b82c  SAME
+input: riya pays Arif 500
+  python: 2f202b6ebbbf2aa02e54fcb4261fe078d4d7dd008d42b3a49741f0cf09c51d3b
+  js:     2f202b6ebbbf2aa02e54fcb4261fe078d4d7dd008d42b3a49741f0cf09c51d3b  SAME
+input: block 1 | prev 00072000202667ae39383de5c...
+  python: 0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec
+  js:     0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec  SAME
+Mine block 1 with 3 zeros in JS: nonce 1619 in 1,620 tries, hash 0000f7db9ee08c1e...  (Python: nonce 1619 in 1,620 tries, hash 0000f7db9ee08c1e...)
+  1 zeros: JS 14 tries, Python 14 tries
+  2 zeros: JS 96 tries, Python 96 tries
+  3 zeros: JS 1,620 tries, Python 1,620 tries
+  4 zeros: JS 1,620 tries, Python 1,620 tries
+  5 zeros: JS 33,73,814 tries, Python 33,73,814 tries
+digit grouping  python: 14 96 1,620 1,620 33,73,814 16,187 11,38,124 10,48,576 65,536
+                js:     14 96 1,620 1,620 33,73,814 16,187 11,38,124 10,48,576 65,536  SAME
+ladder on the page: 1 zeros 14 (about 16); 2 zeros 96 (about 256); 3 zeros 1,620 (about 4,096); 4 zeros 1,620 (about 65,536); 5 zeros 33,73,814 (about 10,48,576)
+ALL CHECKS PASS

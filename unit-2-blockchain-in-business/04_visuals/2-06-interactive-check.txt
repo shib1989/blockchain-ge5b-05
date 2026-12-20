@@ -1,0 +1,16 @@
+OK   College library register
+     python: Use a normal database [state writers]
+     js:     Use a normal database [state writers]
+OK   UPI payment (Riya pays Arif Rs 500)
+     python: Use a normal database [state writers ttp]
+     js:     Use a normal database [state writers ttp]
+OK   Ganga Jute Co-op proof of origin
+     python: Public permissioned blockchain [state writers ttp known trusted public]
+     js:     Public permissioned blockchain [state writers ttp known trusted public]
+OK   Open digital cash for anyone
+     python: Permissionless blockchain [state writers ttp known]
+     js:     Permissionless blockchain [state writers ttp known]
+OK   Four banks share a private trade file
+     python: Private permissioned blockchain [state writers ttp known trusted public]
+     js:     Private permissioned blockchain [state writers ttp known trusted public]
+5 cases, 4 different answers, 0 mismatches

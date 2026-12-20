@@ -1,0 +1,401 @@
+{
+ "facts": [
+  {
+   "key": "walmart_trace",
+   "fact": "Walmart's mango pilot (with IBM, on Hyperledger Fabric): finding the farm of a mango pack",
+   "number": "about 7 days before, 2.2 seconds after; pilots announced Oct 2016",
+   "source": "https://lfdecentralizedtrust.org/case-studies/walmart-case-study",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "iansiti",
+   "fact": "Iansiti & Lakhani, 'The Truth About Blockchain', Harvard Business Review, Jan-Feb 2017: blockchain is 'not a disruptive technology' but 'a foundational technology'; framework axes novelty x complexity (coordination); quadrants single use (bitcoin payments), localization (private ledgers for financial transactions), substitution (retailer gift cards based on bitcoin), transformation (self-executing smart contracts)",
+   "number": "Jan-Feb 2017",
+   "source": "https://enterprisersproject.com/sites/default/files/the_truth_about_blockchain.pdf (HBR reprint R1701J)",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "christensen",
+   "fact": "Sustaining vs disruptive innovation: Christensen, The Innovator's Dilemma (Harvard Business School Press, 1997)",
+   "number": "1997",
+   "source": "book (named in Iansiti & Lakhani 2017)",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "wust",
+   "fact": "Wust & Gervais, 'Do you need a Blockchain?', 2018 Crypto Valley Conference on Blockchain Technology (CVCBT); flowchart: store state? multiple writers? always-online trusted third party? all writers known? all writers trusted? public verifiability? -> database / permissionless / public permissioned / private permissioned; Table I: throughput low / high / very high, latency slow / medium / fast (permissionless / permissioned / central database)",
+   "number": "2018",
+   "source": "https://eprint.iacr.org/2017/375 ; https://discovery.ucl.ac.uk/10182342/1/2017-375.pdf",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "asx",
+   "fact": "ASX (Australian stock exchange) stopped its blockchain-based CHESS replacement after an Accenture review; write-off A$245-255 million before tax",
+   "number": "Nov 2022, A$245-255m",
+   "source": "https://www.itnews.com.au/news/asx-axes-blockchain-based-core-replacement-587904",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "wetrade",
+   "fact": "we.trade, a bank-owned blockchain trade-finance platform (12 banks set it up in 2017, built on Hyperledger, commercial launch 2019), was shutting down; liquidator proposed",
+   "number": "June 2022, 12 banks",
+   "source": "https://www.fintechfutures.com/blockchain-crypto-digital-assets/blockchain-based-trade-finance-platform-we-trade-shuts-shop",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "steam",
+   "fact": "Steam (Valve) stopped accepting bitcoin: fees rose from about 20 US cents to about 20 US dollars, and the price swung",
+   "number": "6 Dec 2017",
+   "source": "https://www.engadget.com/2017/12/06/steam-no-longer-accepts-bitcoin/",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "furlonger",
+   "fact": "Furlonger & Uzureau (2019): five elements (distribution, encryption, immutability, tokenization, decentralization); spectrum blockchain-inspired (first 3 elements) -> blockchain-complete (all 5) -> enhanced (plus AI, IoT, identity)",
+   "number": "5 elements, 3-stage spectrum",
+   "source": "Furlonger & Uzureau, The Real Business of Blockchain (HBR Press 2019); summary read at https://blog.irvingwb.com/blog/2020/10/the-real-business-of-blockchain.html",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "mit",
+   "fact": "MIT issued blockchain-verifiable digital diplomas (Blockcerts, Bitcoin blockchain) to 111 graduates in a 2017 pilot; employers check a diploma online without calling the registrar",
+   "number": "111 graduates, 2017",
+   "source": "https://news.mit.edu/2017/mit-debuts-secure-digital-diploma-using-bitcoin-blockchain-technology-1017",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "ibbic",
+   "fact": "15 Indian banks formed IBBIC (Indian Banks' Blockchain Infrastructure Co.) to digitise letters of credit on blockchain",
+   "number": "15 banks, 2021",
+   "source": "https://www.fintechfutures.com/blockchain-crypto-digital-assets/major-indian-banks-join-trade-finance-blockchain-project-ibbic",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "ibdic",
+   "fact": "IBBIC is now IBDIC (Indian Banks' Digital Infrastructure Company), 18 banks; a Lok Sabha answer says it is scoping domestic letters of credit on blockchain, so the deck calls it a planned use, not a live system",
+   "number": "18 banks, scoping",
+   "source": "https://eparlib.nic.in/bitstream/123456789/2972522/1/AU209.pdf",
+   "read": "2026-12-20"
+  },
+  {
+   "key": "dlr",
+   "fact": "Broadridge DLR (Distributed Ledger Repo): banks settle repo trades (short loans backed by bonds) on a shared ledger; average $385 billion a day in October 2025, up 492% from $65 billion a day in October 2024",
+   "number": "$385 bn a day (Oct 2025) vs $65 bn (Oct 2024)",
+   "source": "https://www.nasdaq.com/press-release/broadridges-distributed-ledger-repo-platform-processes-385-billion-average-daily (Broadridge press release, 10 Nov 2025)",
+   "read": "2026-12-20"
+  },
+  {
+   "key": "georgia",
+   "fact": "Georgia's National Agency of Public Registry and Bitfury: land-title document hashes published to the Bitcoin blockchain; MOUs April 2016 and Feb 2017",
+   "number": "2016-2017",
+   "source": "https://www.newamerica.org/insights/blockchain-for-property-rights-georgia/",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "estonia",
+   "fact": "Estonian E-Health Foundation project (2016) uses blockchain to protect the activity logs of health records",
+   "number": "2016",
+   "source": "https://e-estonia.com/blockchain-healthcare-estonian-experience/",
+   "read": "2026-12-19"
+  }
+ ],
+ "walmart": {
+  "before_days": 7,
+  "after_s": 2.2,
+  "before_s": 604800
+ },
+ "asx_writeoff": "A$245-255 million",
+ "dlr": {
+  "adv_2024_bn": 65,
+  "adv_2025_bn": 385,
+  "month": "October",
+  "release": "10 Nov 2025",
+  "growth_pct": 492
+ },
+ "L5": {
+  "coop": {
+   "weavers": 40,
+   "parties": [
+    "Weaver",
+    "Co-op",
+    "Exporter",
+    "Shop abroad"
+   ]
+  },
+  "trace_before_days": 5,
+  "trace_calls": 6,
+  "trace_after_min": 1,
+  "shop_price": 1000,
+  "weaver_now": 150,
+  "weaver_direct": 250,
+  "share_now": 15,
+  "share_direct": 25,
+  "py": {
+   "code": "import hashlib\ndef fp(text):                  # short SHA-256 fingerprint\n    return hashlib.sha256(text.encode()).hexdigest()[:10]\nsteps = [\"Weaver W07 wove bag B123\", \"Co-op checked bag B123\",\n         \"Exporter shipped bag B123\", \"Shop abroad received B123\"]\nprev, ledger = \"0\" * 10, []\nfor s in steps:                # each record seals the one before it\n    prev = fp(prev + s)\n    ledger.append((prev, s))\nfor code, s in ledger:         # the shop traces bag B123 in one read\n    print(code, s)\nprint(\"Records read:\", len(ledger), \"| phone calls: 0\")",
+   "out": "d6fa83804d Weaver W07 wove bag B123\n69dbbb98ba Co-op checked bag B123\n3a758eb739 Exporter shipped bag B123\nb38be2a210 Shop abroad received B123\nRecords read: 4 | phone calls: 0"
+  }
+ },
+ "L6": {
+  "questions": [
+   [
+    "state",
+    "Do you need to store data (a record)?"
+   ],
+   [
+    "writers",
+    "Are there several writers?"
+   ],
+   [
+    "ttp",
+    "Can one always-online trusted party keep it?"
+   ],
+   [
+    "known",
+    "Are all writers known?"
+   ],
+   [
+    "trusted",
+    "Do all writers trust each other?"
+   ],
+   [
+    "public",
+    "Must outsiders verify it (public check)?"
+   ]
+  ],
+  "cases": {
+   "College library register": {
+    "answers": {
+     "state": true,
+     "writers": false,
+     "ttp": false,
+     "known": true,
+     "trusted": true,
+     "public": false
+    },
+    "result": "Use a normal database",
+    "asked": [
+     "state",
+     "writers"
+    ]
+   },
+   "UPI payment (Riya pays Arif Rs 500)": {
+    "answers": {
+     "state": true,
+     "writers": true,
+     "ttp": true,
+     "known": true,
+     "trusted": false,
+     "public": false
+    },
+    "result": "Use a normal database",
+    "asked": [
+     "state",
+     "writers",
+     "ttp"
+    ]
+   },
+   "Ganga Jute Co-op proof of origin": {
+    "answers": {
+     "state": true,
+     "writers": true,
+     "ttp": false,
+     "known": true,
+     "trusted": false,
+     "public": true
+    },
+    "result": "Public permissioned blockchain",
+    "asked": [
+     "state",
+     "writers",
+     "ttp",
+     "known",
+     "trusted",
+     "public"
+    ]
+   },
+   "Open digital cash for anyone": {
+    "answers": {
+     "state": true,
+     "writers": true,
+     "ttp": false,
+     "known": false,
+     "trusted": false,
+     "public": true
+    },
+    "result": "Permissionless blockchain",
+    "asked": [
+     "state",
+     "writers",
+     "ttp",
+     "known"
+    ]
+   },
+   "Four banks share a private trade file": {
+    "answers": {
+     "state": true,
+     "writers": true,
+     "ttp": false,
+     "known": true,
+     "trusted": false,
+     "public": false
+    },
+    "result": "Private permissioned blockchain",
+    "asked": [
+     "state",
+     "writers",
+     "ttp",
+     "known",
+     "trusted",
+     "public"
+    ]
+   }
+  },
+  "criteria": [
+   "Shared record needed",
+   "Several writers",
+   "Writers don't fully trust",
+   "No trusted middle party",
+   "Tamper-evident history",
+   "Outsiders must verify"
+  ],
+  "score_coop": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "score_lib": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "max": 12,
+  "tot_coop": 12,
+  "tot_lib": 2,
+  "rule_hi": 8,
+  "rule_lo": 4,
+  "coop_writers": [
+   "40 weavers",
+   "co-op office",
+   "exporter",
+   "shops abroad"
+  ],
+  "py": {
+   "code": "def decide(state, writers, ttp, known, trusted, public):\n    if not state or not writers or ttp:   # Wust & Gervais, Q1-Q3\n        return \"normal database\"\n    if not known:                         # Q4: strangers may write\n        return \"permissionless blockchain\"\n    if trusted:                           # Q5: all writers trust\n        return \"normal database\"\n    return \"public permissioned\" if public else \"private permissioned\"\ncases = {\"Library register\": (1, 0, 0, 1, 1, 0),\n         \"UPI payment\":      (1, 1, 1, 1, 0, 0),\n         \"Ganga Jute Co-op\": (1, 1, 0, 1, 0, 1)}\nfor name, a in cases.items():\n    print(f\"{name:17} -> {decide(*a)}\")",
+   "out": "Library register  -> normal database\nUPI payment       -> normal database\nGanga Jute Co-op  -> public permissioned"
+  }
+ },
+ "L7": {
+  "principles": [
+   [
+    "Start from the problem",
+    "Name the pain, not the tech."
+   ],
+   [
+    "Check the criteria",
+    "Lecture 6 flow first."
+   ],
+   [
+    "Bring partners in early",
+    "One writer = a database."
+   ],
+   [
+    "Decide governance early",
+    "Who rules, pays, joins, fixes."
+   ],
+   [
+    "Start small, measure",
+    "A pilot with before/after numbers."
+   ],
+   [
+    "Plan for scale and rules",
+    "Volume, law, exit."
+   ]
+  ],
+  "pilot": {
+   "weavers": 5,
+   "exporter": 1,
+   "shops": 2,
+   "bags": 200,
+   "weeks": 8
+  },
+  "pilot_cost": 120000,
+  "monthly_gain": 15000,
+  "trace_before_h": 120,
+  "trace_after_h": 0.25,
+  "payback_months": 8,
+  "cum": [
+   0,
+   15000,
+   30000,
+   45000,
+   60000,
+   75000,
+   90000,
+   105000,
+   120000,
+   135000,
+   150000,
+   165000,
+   180000
+  ],
+  "py": {
+   "code": "pilot_cost = 1_20_000    # rupees: set-up + 8 weeks (example)\nmonthly_gain = 15_000    # rupees saved or earned each month (example)\nbefore_h, after_h = 120, 0.25   # hours to answer \"where was it made?\"\nsaved, month = 0, 0\nwhile saved < pilot_cost:       # add one month of gain at a time\n    month += 1\n    saved += monthly_gain\nprint(\"Answer time:\", before_h, \"h ->\", after_h, \"h\")\nprint(\"Pays back in month\", month, \"| saved Rs\", saved / 1_00_000, \"lakh\")",
+   "out": "Answer time: 120 h -> 0.25 h\nPays back in month 8 | saved Rs 1.2 lakh"
+  }
+ },
+ "L8": {
+  "fields": [
+   "Problem",
+   "Who writes",
+   "Who reads",
+   "Why not a database",
+   "Pilot",
+   "Partners",
+   "Value measure",
+   "Risks"
+  ],
+  "plan_coop": {
+   "Problem": "Shops abroad can't check origin or fair pay",
+   "Who writes": "Weavers (via co-op office), exporter, shops",
+   "Who reads": "Shops, their customers, co-op members",
+   "Why not a database": "No one party all trust; outsiders verify",
+   "Pilot": "5 weavers, 200 bags, 2 shops, 8 weeks",
+   "Partners": "Kolkata exporter, 2 shops, a tech firm",
+   "Value measure": "Answer time 120 h -> 0.25 h; price per bag",
+   "Risks": "Wrong data typed in; partners drop out"
+  },
+  "workshop": [
+   [
+    "Recap Unit II",
+    5
+   ],
+   [
+    "Example plan: jute co-op",
+    10
+   ],
+   [
+    "Draft your plan (pairs)",
+    20
+   ],
+   [
+    "Faculty input, 3 plans",
+    15
+   ],
+   [
+    "Wrap-up + test notice",
+    10
+   ]
+  ],
+  "py": {
+   "code": "fields = [\"Problem\", \"Who writes\", \"Who reads\", \"Why not a database\",\n          \"Pilot\", \"Partners\", \"Value measure\", \"Risks\"]\nmy_plan = {\"Problem\": \"Sweet shop orders get lost\",\n           \"Who writes\": \"Only the shop owner\",\n           \"Who reads\": \"Owner and two staff\",\n           \"Pilot\": \"One week, 50 orders\"}\nempty = [f for f in fields if not my_plan.get(f)]\nprint(\"Filled:\", len(fields) - len(empty), \"of\", len(fields))\nprint(\"Still empty:\", \", \".join(empty))\nif my_plan[\"Who writes\"].startswith(\"Only\"):\n    print(\"One writer: a normal database is enough (Lecture 6, Q2)\")",
+   "out": "Filled: 4 of 8\nStill empty: Why not a database, Partners, Value measure, Risks\nOne writer: a normal database is enough (Lecture 6, Q2)"
+  }
+ },
+ "surprise_test": "date given in class, Units I-II"
+}

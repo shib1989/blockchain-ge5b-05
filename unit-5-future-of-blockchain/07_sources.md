@@ -1,0 +1,51 @@
+# Unit V · The future of blockchain · sources
+
+Blockchain (GE 5B-05), Lectures 17–19. Every web fact below was read on 19 Dec 2026, or on 20 Dec 2026 where marked (facts re-checked or added after your review). Facts change: check again before teaching.
+
+## Books (with editions)
+- Kaushik, Block Chain & Crypto Currencies, 2nd ed. (Khanna Publishing, 2021) — session plan text book. Chapters named by topic only (applications; challenges and limits): please check chapter numbers.
+- Furlonger & Uzureau, The Real Business of Blockchain, 1st ed. (Harvard Business Review Press, 2019) — reference book.
+- Narayanan, Bonneau, Felten, Miller & Goldfeder, Bitcoin and Cryptocurrency Technologies, 1st ed. (Princeton University Press, 2016) — mining and energy (L18).
+
+## Papers and standards
+- Wüst & Gervais, Do you need a Blockchain? (IEEE CVCBT 2018), https://eprint.iacr.org/2017/375 — the six questions (L19, interactive).
+- Castro & Liskov, Practical Byzantine Fault Tolerance (OSDI 1999), pmg.csail.mit.edu/papers/osdi99.pdf — n = 3f + 1 (L19).
+- W3C, Verifiable Credentials Data Model v2.0, Recommendation 15 May 2025, https://www.w3.org/TR/2025/REC-vc-data-model-2.0-20250515/ (L17).
+- NIST FIPS 203, 204, 205 (post-quantum standards, 13 Aug 2024) (L18).
+- SHA-256: NIST FIPS 180-4; all hashes on the slides computed with Python hashlib.
+
+## Web facts (fact · number · source · date read)
+
+- **err**: RBI retail digital rupee pilot (e₹-R) began 1 Dec 2022 (4 cities, 4 banks first); wholesale pilot (e₹-W) began 1 Nov 2022 with 9 banks. *1 Dec 2022 / 1 Nov 2022*. Source: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=54773 ; https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=54616 (read 19 Dec 2026)
+- **er_retail**: RBI Handbook of Statistics on Indian Economy, Table 152 'eRupee in Circulation' (dated 31 Jul 2026): retail e-rupee (e₹-R) in circulation Rs 234.04 crore (2023-24), Rs 1,016.50 crore (2024-25), Rs 771.66 crore (2025-26); one measure (retail) for all three years. Wholesale e₹ was Rs 0.08 crore in 2023-24 and nil after. *234.04 / 1,016.50 / 771.66 crore (retail)*. Source: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23977 (read 20 Dec 2026)
+- **er_2025**: RBI Annual Report 2024-25 (news report): retail pilot at 17 banks and 60 lakh users (end-March 2025). *17 banks; 60 lakh users*. Source: https://www.deccanherald.com/business/e-rupee-in-circulation-grows-to-rs-1k-cr-rbi-exploring-cross-border-cbdc-pilots-3562394 (read 19 Dec 2026)
+- **er_2026**: RBI Annual Report 2025-26: retail e-rupee in circulation Rs 771.66 crore on 31 March 2026, down from Rs 1,016.46 crore (a 24% fall); RBI plans cross-border pilots and wider use in benefit transfers in 2026-27. *771.66 crore (-24%)*. Source: https://www.business-standard.com/finance/news/rbi-cross-border-cbdc-pilots-digital-currency-2026-27-126052900721_1.html ; https://www.inkl.com/news/retail-central-bank-digital-currency-in-circulation-falls-by-24-in-fy26 (read 19 Dec 2026)
+- **buidl**: BlackRock launched its first tokenised fund, BUIDL (USD Institutional Digital Liquidity Fund), on Ethereum on 20 March 2024; it holds cash, US Treasury bills and repurchase agreements; Securitize is the transfer agent and tokenisation platform. *20 Mar 2024*. Source: https://www.nasdaq.com/press-release/blackrock-launches-its-first-tokenized-fund-buidl-on-the-ethereum-network-2024-03-20 (read 19 Dec 2026)
+- **vc2**: W3C made Verifiable Credentials 2.0 a W3C Recommendation (web standard) on 15 May 2025: a digital certificate whose claims anyone can check, e.g. a university degree or a driving licence. *15 May 2025*. Source: https://www.w3.org/press-releases/2025/verifiable-credentials-2-0 (read 19 Dec 2026)
+- **nbf_use**: PIB backgrounder 24 Oct 2025: more than 34 crore documents verified on MeitY's National Blockchain Framework (as of 21 Oct 2025); framework launched 4 Sep 2024. *34 crore documents*. Source: https://pib.gov.in/PressReleasePage.aspx?PRID=2182023 ; https://pib.gov.in/PressReleasePage.aspx?PRID=2051934 (read 19 Dec 2026)
+- **carrefour**: Carrefour (France) launched what it called Europe's first food blockchain on 7 Mar 2018: free-range Auvergne chickens first; a QR code on the pack shows where the bird was reared, its feed and more; eight product lines planned by the end of 2018 (eggs, cheese, milk, oranges, tomatoes, salmon, beef). *7 Mar 2018; 8 product lines*. Source: https://www.esmmagazine.com/supply-chain/carrefour-unveils-europes-first-food-blockchain-56730 (read 20 Dec 2026)
+- **walmart**: Walmart with IBM on Hyperledger Fabric: tracing where a mango came from took about 7 days before, 2.2 seconds after. *7 days -> 2.2 s*. Source: https://lfdecentralizedtrust.org/case-studies/walmart-case-study (read 19 Dec 2026)
+- **mango**: Mango Markets (Oct 2022): a trader pushed up the price feed of the MNGO token and borrowed against the fake value; CFTC press release 9 Jan 2023. *over USD 110 million taken*. Source: https://www.cftc.gov/PressRoom/PressReleases/8647-23 (read 19 Dec 2026)
+- **nft95**: dappGambl study (Sept 2023): 69,795 of 73,257 NFT collections had a market value of 0 ether, about 95%; about 23 million people held them. *95% of 73,257*. Source: https://www.digitalmusicnews.com/2023/09/21/nft-prices-september-2023-study/ (read 19 Dec 2026)
+- **dencun**: Ethereum's Dencun upgrade went live 13 March 2024 (13:55 UTC): EIP-4844 adds cheap temporary data 'blobs' (kept about 18 days) for rollups, which lowers layer-2 fees. *13 Mar 2024*. Source: https://ethereum.org/roadmap/dencun/ (read 19 Dec 2026)
+- **btc_energy**: Cambridge Centre for Alternative Finance study (28 Apr 2025): Bitcoin mining uses about 138 TWh of electricity a year, about 0.5% of the world's; 52.4% from sustainable sources. *138 TWh; 0.5%; 52.4%*. Source: https://www.jbs.cam.ac.uk/2025/cambridge-study-sustainable-energy-rising-in-bitcoin-mining/ (read 19 Dec 2026)
+- **merge**: Ethereum moved from proof of work to proof of stake (The Merge) on 15 Sep 2022; energy use fell by about 99.95%. *15 Sep 2022; -99.95%*. Source: https://ethereum.org/content/roadmap/merge/index.md (read 19 Dec 2026)
+- **btc_tps**: Bitcoin throughput: the best known earlier bound for average throughput was 7 transactions per second; the paper's own theoretical upper bound is 27 (Georgiadis, IACR ePrint 2019/416). *about 7 per second*. Source: https://eprint.iacr.org/2019/416 (read 19 Dec 2026)
+- **upi_nov26**: UPI payments in November 2026 (NPCI data, news report). *24.72 billion in the month*. Source: https://inc42.com/buzz/upi-transactions-fall-2-9-mom-to-24-72-bn-in-november/ (read 19 Dec 2026)
+- **pqc**: NIST released its first three post-quantum standards on 13 Aug 2024: FIPS 203 (ML-KEM, key setup), FIPS 204 (ML-DSA, digital signatures) and FIPS 205 (SLH-DSA, backup signatures); NIST warns quantum computers could break today's public-key encryption. *13 Aug 2024*. Source: https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards (read 19 Dec 2026)
+- **tax30**: India: income from transfer of a VDA (virtual digital asset) taxed at a flat 30% (section 115BBH, Finance Act 2022); 1% TDS on transfers (section 194S, from 1 Jul 2022). *30%; 1%*. Source: https://www.incometaxindia.gov.in/w/section-115bbh ; https://www.incometaxindia.gov.in/w/section-194s (read 19 Dec 2026)
+- **fiu**: VDA service providers brought under the anti-money-laundering law PMLA in March 2023; must register with FIU-IND (Financial Intelligence Unit-India). *March 2023*. Source: https://pib.gov.in/PressReleasePage.aspx?PRID=1991372 (read 19 Dec 2026)
+- **nolaw**: As of Dec 2026 India is yet to introduce a dedicated law for crypto (Inc42 news report, 17 Dec 2026: a parliamentary panel chief says India should hold off on legalising crypto). *no full law (Dec 2026)*. Source: https://inc42.com/buzz/india-should-hold-off-on-legalising-crypto-parl-panel-chief/ (read 20 Dec 2026)
+- **mica**: EU MiCA (Markets in Crypto-Assets Regulation) applies from 30 Dec 2024. *30 Dec 2024*. Source: https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-149-entry-force-and-application (read 19 Dec 2026)
+- **scams**: Chainalysis estimate (reported 14 Jan 2026): crypto scams caused over USD 17 billion of losses in 2025, a record; impersonation scams grew more than 1,400% in a year. *USD 17 billion; +1,400%*. Source: https://decrypt.co/354624 (read 19 Dec 2026)
+- **ronin**: Ronin bridge (Axie Infinity game network) hacked on 23 Mar 2022, found 29 Mar 2022: stolen keys forged withdrawals; about USD 625 million taken. The attacker controlled 5 of the 9 validator keys, the number needed to approve. *USD 625 million; 5 of 9 keys*. Source: https://techcrunch.com/2022/03/29/axie-infinitys-ronin-network-suffers-%e2%89%88625m-exploit-in-largest-defi-hack-to-date ; https://halborn.com/explained-the-ronin-hack-march-2022/ (read 19 Dec 2026)
+- **wust**: Wüst & Gervais, 'Do you need a Blockchain?' (IEEE CVCBT 2018): store state? several writers? an always-online trusted third party? writers known? all writers trusted? public verifiability?. *6 questions*. Source: https://eprint.iacr.org/2017/375 (paper) (read 19 Dec 2026)
+- **pbft**: PBFT (practical Byzantine fault tolerance), Castro & Liskov, OSDI 1999: n = 3f + 1 members tolerate f faulty. *3f + 1*. Source: Castro & Liskov, Practical Byzantine Fault Tolerance, OSDI 1999 (pmg.csail.mit.edu/papers/osdi99.pdf) (read 19 Dec 2026)
+- **dpdp12**: Digital Personal Data Protection Act 2023, section 12: right to correction and erasure of personal data. *sec. 12*. Source: https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf (read 19 Dec 2026)
+
+## Teaching examples (made up, labelled "example numbers" on the slides)
+- Ganga Jute Co-op (40 weavers, batch 17 of 400 bags, ₹120 a bag, floor ₹110, 4 validators), fit scores, risk scores before/after, the ₹10 lakh warehouse token split, the 1,000-payment layer-2 bundle, the SKF-style mark sheet line (roll number 23-CS-041 is invented).
+- All figures drawn with matplotlib by 04_visuals/code scripts; no photos, logos or copyrighted images.
+
+## Licence
+Course materials: CC BY-NC (as for the other subjects).

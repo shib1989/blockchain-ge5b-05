@@ -1,0 +1,11 @@
+ganga -> 0 warnings: ready for peer review
+certificates -> 1 warning: fix before review
+rushed -> 5 warnings: fix before review
+own -> Fill all 7 parts: 1 of 7 done
+ok   own idea opens with every part empty
+ok   own idea card reads "Fill all 7 parts: 1 of 7 done"
+ok   own idea shows no warning count before the student acts
+ok   after part 2: "Fill all 7 parts: 2 of 7 done"
+ok   after parts 3-6: "Fill all 7 parts: 6 of 7 done"
+ok   all 7 filled like the co-op: "0 warnings: ready for peer review"
+ALL OK

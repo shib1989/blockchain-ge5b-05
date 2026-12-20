@@ -1,0 +1,552 @@
+{
+ "read_on": "19 Dec 2026",
+ "facts": [
+  {
+   "key": "err",
+   "fact": "RBI retail digital rupee pilot (e₹-R) began 1 Dec 2022 (4 cities, 4 banks first); wholesale pilot (e₹-W) began 1 Nov 2022 with 9 banks",
+   "number": "1 Dec 2022 / 1 Nov 2022",
+   "source": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=54773 ; https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=54616",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "er_retail",
+   "fact": "RBI Handbook of Statistics on Indian Economy, Table 152 'eRupee in Circulation' (dated 31 Jul 2026): retail e-rupee (e₹-R) in circulation Rs 234.04 crore (2023-24), Rs 1,016.50 crore (2024-25), Rs 771.66 crore (2025-26); one measure (retail) for all three years. Wholesale e₹ was Rs 0.08 crore in 2023-24 and nil after",
+   "number": "234.04 / 1,016.50 / 771.66 crore (retail)",
+   "source": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23977",
+   "read": "20 Dec 2026"
+  },
+  {
+   "key": "er_2025",
+   "fact": "RBI Annual Report 2024-25 (news report): retail pilot at 17 banks and 60 lakh users (end-March 2025)",
+   "number": "17 banks; 60 lakh users",
+   "source": "https://www.deccanherald.com/business/e-rupee-in-circulation-grows-to-rs-1k-cr-rbi-exploring-cross-border-cbdc-pilots-3562394",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "er_2026",
+   "fact": "RBI Annual Report 2025-26: retail e-rupee in circulation Rs 771.66 crore on 31 March 2026, down from Rs 1,016.46 crore (a 24% fall); RBI plans cross-border pilots and wider use in benefit transfers in 2026-27",
+   "number": "771.66 crore (-24%)",
+   "source": "https://www.business-standard.com/finance/news/rbi-cross-border-cbdc-pilots-digital-currency-2026-27-126052900721_1.html ; https://www.inkl.com/news/retail-central-bank-digital-currency-in-circulation-falls-by-24-in-fy26",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "buidl",
+   "fact": "BlackRock launched its first tokenised fund, BUIDL (USD Institutional Digital Liquidity Fund), on Ethereum on 20 March 2024; it holds cash, US Treasury bills and repurchase agreements; Securitize is the transfer agent and tokenisation platform",
+   "number": "20 Mar 2024",
+   "source": "https://www.nasdaq.com/press-release/blackrock-launches-its-first-tokenized-fund-buidl-on-the-ethereum-network-2024-03-20",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "vc2",
+   "fact": "W3C made Verifiable Credentials 2.0 a W3C Recommendation (web standard) on 15 May 2025: a digital certificate whose claims anyone can check, e.g. a university degree or a driving licence",
+   "number": "15 May 2025",
+   "source": "https://www.w3.org/press-releases/2025/verifiable-credentials-2-0",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "nbf_use",
+   "fact": "PIB backgrounder 24 Oct 2025: more than 34 crore documents verified on MeitY's National Blockchain Framework (as of 21 Oct 2025); framework launched 4 Sep 2024",
+   "number": "34 crore documents",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2182023 ; https://pib.gov.in/PressReleasePage.aspx?PRID=2051934",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "carrefour",
+   "fact": "Carrefour (France) launched what it called Europe's first food blockchain on 7 Mar 2018: free-range Auvergne chickens first; a QR code on the pack shows where the bird was reared, its feed and more; eight product lines planned by the end of 2018 (eggs, cheese, milk, oranges, tomatoes, salmon, beef)",
+   "number": "7 Mar 2018; 8 product lines",
+   "source": "https://www.esmmagazine.com/supply-chain/carrefour-unveils-europes-first-food-blockchain-56730",
+   "read": "20 Dec 2026"
+  },
+  {
+   "key": "walmart",
+   "fact": "Walmart with IBM on Hyperledger Fabric: tracing where a mango came from took about 7 days before, 2.2 seconds after",
+   "number": "7 days -> 2.2 s",
+   "source": "https://lfdecentralizedtrust.org/case-studies/walmart-case-study",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "mango",
+   "fact": "Mango Markets (Oct 2022): a trader pushed up the price feed of the MNGO token and borrowed against the fake value; CFTC press release 9 Jan 2023",
+   "number": "over USD 110 million taken",
+   "source": "https://www.cftc.gov/PressRoom/PressReleases/8647-23",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "nft95",
+   "fact": "dappGambl study (Sept 2023): 69,795 of 73,257 NFT collections had a market value of 0 ether, about 95%; about 23 million people held them",
+   "number": "95% of 73,257",
+   "source": "https://www.digitalmusicnews.com/2023/09/21/nft-prices-september-2023-study/",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "dencun",
+   "fact": "Ethereum's Dencun upgrade went live 13 March 2024 (13:55 UTC): EIP-4844 adds cheap temporary data 'blobs' (kept about 18 days) for rollups, which lowers layer-2 fees",
+   "number": "13 Mar 2024",
+   "source": "https://ethereum.org/roadmap/dencun/",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "btc_energy",
+   "fact": "Cambridge Centre for Alternative Finance study (28 Apr 2025): Bitcoin mining uses about 138 TWh of electricity a year, about 0.5% of the world's; 52.4% from sustainable sources",
+   "number": "138 TWh; 0.5%; 52.4%",
+   "source": "https://www.jbs.cam.ac.uk/2025/cambridge-study-sustainable-energy-rising-in-bitcoin-mining/",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "merge",
+   "fact": "Ethereum moved from proof of work to proof of stake (The Merge) on 15 Sep 2022; energy use fell by about 99.95%",
+   "number": "15 Sep 2022; -99.95%",
+   "source": "https://ethereum.org/content/roadmap/merge/index.md",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "btc_tps",
+   "fact": "Bitcoin throughput: the best known earlier bound for average throughput was 7 transactions per second; the paper's own theoretical upper bound is 27 (Georgiadis, IACR ePrint 2019/416)",
+   "number": "about 7 per second",
+   "source": "https://eprint.iacr.org/2019/416",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "upi_nov26",
+   "fact": "UPI payments in November 2026 (NPCI data, news report)",
+   "number": "24.72 billion in the month",
+   "source": "https://inc42.com/buzz/upi-transactions-fall-2-9-mom-to-24-72-bn-in-november/",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "pqc",
+   "fact": "NIST released its first three post-quantum standards on 13 Aug 2024: FIPS 203 (ML-KEM, key setup), FIPS 204 (ML-DSA, digital signatures) and FIPS 205 (SLH-DSA, backup signatures); NIST warns quantum computers could break today's public-key encryption",
+   "number": "13 Aug 2024",
+   "source": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "tax30",
+   "fact": "India: income from transfer of a VDA (virtual digital asset) taxed at a flat 30% (section 115BBH, Finance Act 2022); 1% TDS on transfers (section 194S, from 1 Jul 2022)",
+   "number": "30%; 1%",
+   "source": "https://www.incometaxindia.gov.in/w/section-115bbh ; https://www.incometaxindia.gov.in/w/section-194s",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "fiu",
+   "fact": "VDA service providers brought under the anti-money-laundering law PMLA in March 2023; must register with FIU-IND (Financial Intelligence Unit-India)",
+   "number": "March 2023",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=1991372",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "nolaw",
+   "fact": "As of Dec 2026 India is yet to introduce a dedicated law for crypto (Inc42 news report, 17 Dec 2026: a parliamentary panel chief says India should hold off on legalising crypto)",
+   "number": "no full law (Dec 2026)",
+   "source": "https://inc42.com/buzz/india-should-hold-off-on-legalising-crypto-parl-panel-chief/",
+   "read": "20 Dec 2026"
+  },
+  {
+   "key": "mica",
+   "fact": "EU MiCA (Markets in Crypto-Assets Regulation) applies from 30 Dec 2024",
+   "number": "30 Dec 2024",
+   "source": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-149-entry-force-and-application",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "scams",
+   "fact": "Chainalysis estimate (reported 14 Jan 2026): crypto scams caused over USD 17 billion of losses in 2025, a record; impersonation scams grew more than 1,400% in a year",
+   "number": "USD 17 billion; +1,400%",
+   "source": "https://decrypt.co/354624",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "ronin",
+   "fact": "Ronin bridge (Axie Infinity game network) hacked on 23 Mar 2022, found 29 Mar 2022: stolen keys forged withdrawals; about USD 625 million taken. The attacker controlled 5 of the 9 validator keys, the number needed to approve",
+   "number": "USD 625 million; 5 of 9 keys",
+   "source": "https://techcrunch.com/2022/03/29/axie-infinitys-ronin-network-suffers-%e2%89%88625m-exploit-in-largest-defi-hack-to-date ; https://halborn.com/explained-the-ronin-hack-march-2022/",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "wust",
+   "fact": "Wüst & Gervais, 'Do you need a Blockchain?' (IEEE CVCBT 2018): store state? several writers? an always-online trusted third party? writers known? all writers trusted? public verifiability?",
+   "number": "6 questions",
+   "source": "https://eprint.iacr.org/2017/375 (paper)",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "pbft",
+   "fact": "PBFT (practical Byzantine fault tolerance), Castro & Liskov, OSDI 1999: n = 3f + 1 members tolerate f faulty",
+   "number": "3f + 1",
+   "source": "Castro & Liskov, Practical Byzantine Fault Tolerance, OSDI 1999 (pmg.csail.mit.edu/papers/osdi99.pdf)",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "dpdp12",
+   "fact": "Digital Personal Data Protection Act 2023, section 12: right to correction and erasure of personal data",
+   "number": "sec. 12",
+   "source": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf",
+   "read": "19 Dec 2026"
+  }
+ ],
+ "erupee": {
+  "years": [
+   "Mar 2024",
+   "Mar 2025",
+   "Mar 2026"
+  ],
+  "crore": [
+   234.04,
+   1016.5,
+   771.66
+  ],
+  "measure": "retail e₹ (e₹-R) in circulation",
+  "growth_x": 4.3,
+  "fall_pct": 24
+ },
+ "areas": [
+  {
+   "name": "Digital rupee",
+   "status": "live pilot",
+   "unit": "Unit I, IV",
+   "note": "RBI e₹ pilot\nsince Dec 2022"
+  },
+  {
+   "name": "Tokenised assets",
+   "status": "growing",
+   "unit": "Unit III",
+   "note": "BlackRock BUIDL\nfund, Mar 2024"
+  },
+  {
+   "name": "Digital identity",
+   "status": "growing",
+   "unit": "Unit I",
+   "note": "W3C credentials\nstandard, May 2025"
+  },
+  {
+   "name": "Supply chain",
+   "status": "in use",
+   "unit": "Unit II",
+   "note": "Carrefour chicken\nwith farm QR, 2018"
+  },
+  {
+   "name": "DeFi (code finance)",
+   "status": "risky",
+   "unit": "Unit III, IV",
+   "note": "Mango Markets\nhack, Oct 2022"
+  },
+  {
+   "name": "NFTs",
+   "status": "shrank",
+   "unit": "Unit III",
+   "note": "95% of collections\nnow worth zero"
+  },
+  {
+   "name": "Layer-2 scaling",
+   "status": "growing",
+   "unit": "Unit I",
+   "note": "Ethereum Dencun\nupgrade, Mar 2024"
+  },
+  {
+   "name": "AI + IoT links",
+   "status": "early idea",
+   "unit": "Unit II",
+   "note": "no large-scale\nproof yet"
+  }
+ ],
+ "tok": {
+  "value": 1000000,
+  "tokens": 1000,
+  "per": 1000,
+  "buy": 5,
+  "buy_value": 5000
+ },
+ "l2": {
+  "payments": 1000,
+  "fee_main": 100,
+  "fee_each": 0.1
+ },
+ "fit": {
+  "criteria": [
+   "many parties share it",
+   "buyers need proof",
+   "ready to use now"
+  ],
+  "rows": [
+   {
+    "name": "Supply chain",
+    "s": [
+     5,
+     5,
+     4
+    ],
+    "total": 14
+   },
+   {
+    "name": "Digital certificates",
+    "s": [
+     4,
+     4,
+     4
+    ],
+    "total": 12
+   },
+   {
+    "name": "Digital rupee",
+    "s": [
+     3,
+     2,
+     3
+    ],
+    "total": 8
+   },
+   {
+    "name": "Layer-2",
+    "s": [
+     2,
+     2,
+     3
+    ],
+    "total": 7
+   },
+   {
+    "name": "Tokenised assets",
+    "s": [
+     2,
+     2,
+     2
+    ],
+    "total": 6
+   },
+   {
+    "name": "NFTs",
+    "s": [
+     1,
+     1,
+     2
+    ],
+    "total": 4
+   }
+  ]
+ },
+ "py17": {
+  "code": "import hashlib\ndef sha(text): return hashlib.sha256(text.encode()).hexdigest()\ncert = \"SKF | Roll 23-CS-041 | Blockchain GE 5B-05 | Grade A\"\non_chain = sha(cert)          # the college keeps only this fingerprint\nprint(\"Stored fingerprint:\", on_chain[:20] + \"...\")\n# two copies reach an employer\nfor copy in [cert, cert.replace(\"Grade A\", \"Grade O\")]:\n    ok = sha(copy) == on_chain\n    print(copy[-7:], \"->\", \"genuine\" if ok else \"edited, reject\")\nprint(\"On chain:\", len(on_chain), \"hex letters, no personal data\")",
+  "out": "Stored fingerprint: 984fdf6afc9a682084e4...\nGrade A -> genuine\nGrade O -> edited, reject\nOn chain: 64 hex letters, no personal data"
+ },
+ "scale": {
+  "upi_month_bn": 24.72,
+  "upi_per_sec": 9537,
+  "btc_per_sec": 7,
+  "ratio": 1362
+ },
+ "energy": {
+  "eth_before": 100,
+  "eth_after": 0.05,
+  "btc_twh": 138,
+  "btc_share": 0.5,
+  "btc_green": 52.4
+ },
+ "risks": [
+  {
+   "name": "Energy use",
+   "fix": "permissioned voting, no mining",
+   "before": [
+    4,
+    2
+   ],
+   "after": [
+    1,
+    2
+   ],
+   "sb": 8,
+   "sa": 2,
+   "band": "Medium",
+   "band_after": "Low"
+  },
+  {
+   "name": "Too slow / costly",
+   "fix": "batch records (layer-2 idea)",
+   "before": [
+    3,
+    3
+   ],
+   "after": [
+    2,
+    2
+   ],
+   "sb": 9,
+   "sa": 4,
+   "band": "Medium",
+   "band_after": "Low"
+  },
+  {
+   "name": "Quantum threat",
+   "fix": "plan move to NIST signatures",
+   "before": [
+    1,
+    5
+   ],
+   "after": [
+    1,
+    3
+   ],
+   "sb": 5,
+   "sa": 3,
+   "band": "Medium",
+   "band_after": "Low"
+  },
+  {
+   "name": "Rules change",
+   "fix": "no token; follow FIU and tax rules",
+   "before": [
+    3,
+    4
+   ],
+   "after": [
+    2,
+    2
+   ],
+   "sb": 12,
+   "sa": 4,
+   "band": "Medium",
+   "band_after": "Low"
+  },
+  {
+   "name": "Scams on members",
+   "fix": "train weavers; never share keys",
+   "before": [
+    4,
+    4
+   ],
+   "after": [
+    2,
+    3
+   ],
+   "sb": 16,
+   "sa": 6,
+   "band": "High",
+   "band_after": "Medium"
+  },
+  {
+   "name": "Bridge / link hack",
+   "fix": "no bridge; more keys to approve",
+   "before": [
+    2,
+    5
+   ],
+   "after": [
+    1,
+    4
+   ],
+   "sb": 10,
+   "sa": 4,
+   "band": "Medium",
+   "band_after": "Low"
+  }
+ ],
+ "risk_total": {
+  "before": 60,
+  "after": 23
+ },
+ "py18": {
+  "code": "import hashlib\ndef sha(text): return hashlib.sha256(text.encode()).hexdigest()\npays = [f\"payment {i}: Riya pays Arif 500\" for i in range(1, 1001)]\nsummary = sha(\"\".join(pays))       # one line goes on the main chain\nprint(\"Payments off chain:\", len(pays))\nprint(\"Summary on chain:  \", summary[:20] + \"...\")\nfee_main = 100                     # rupees for one main-chain entry\nprint(\"Fee per payment: Rs\", fee_main / len(pays))\npays[499] = \"payment 500: Riya pays Arif 5000\"   # one edit\nprint(\"After one edit, summary same?\", sha(\"\".join(pays)) == summary)",
+  "out": "Payments off chain: 1000\nSummary on chain:   11665ebc1ab494863a90...\nFee per payment: Rs 0.1\nAfter one edit, summary same? False"
+ },
+ "batch": {
+  "batch": 17,
+  "bags": 400,
+  "weavers": 40,
+  "bags_each": 10,
+  "pay_bag": 120,
+  "floor": 110,
+  "pay_weaver": 1200,
+  "pay_total": 48000
+ },
+ "validators": {
+  "names": [
+   "Co-op office",
+   "Kolkata exporter",
+   "Auditor",
+   "Weavers' rep."
+  ],
+  "f": 1,
+  "n": 4
+ },
+ "wg_walk": [
+  [
+   "Need to store records?",
+   "Yes"
+  ],
+  [
+   "Several writers?",
+   "Yes: co-op, exporter, auditor"
+  ],
+  [
+   "One always-online party all trust?",
+   "No"
+  ],
+  [
+   "Writers known?",
+   "Yes"
+  ],
+  [
+   "All writers trust each other?",
+   "No"
+  ],
+  [
+   "Outsiders must check?",
+   "Yes: shops abroad"
+  ]
+ ],
+ "wg_result": "permissioned, readable by buyers (consortium)",
+ "rubric": [
+  [
+   "Problem and users clear",
+   "vague",
+   "named users",
+   "users + numbers"
+  ],
+  [
+   "Needs a blockchain? (Unit II)",
+   "not checked",
+   "some questions",
+   "all 6 questions"
+  ],
+  [
+   "On / off chain split (Unit I)",
+   "personal data on",
+   "mixed",
+   "only fingerprints"
+  ],
+  [
+   "Who validates (Unit I, IV)",
+   "nobody named",
+   "one party",
+   "3f+1 named"
+  ],
+  [
+   "Risks and fixes (L18)",
+   "none",
+   "1-2 risks",
+   "3+ risks with fixes"
+  ]
+ ],
+ "rubric_max": 10,
+ "workshop": [
+  [
+   "0-10 min",
+   "Recap: five units on one page"
+  ],
+  [
+   "10-35 min",
+   "Fill the canvas, draw 3 screens"
+  ],
+  [
+   "35-50 min",
+   "Swap with a team; score with the rubric"
+  ],
+  [
+   "50-60 min",
+   "Two teams present; wrap-up"
+  ]
+ ],
+ "py19": {
+  "code": "import hashlib\ndef sha(t): return hashlib.sha256(t.encode()).hexdigest()\nrecs = [f\"batch {b}: paid 48000\" for b in (15, 16, 17)]\nchain, prev = [], \"0\" * 64\nfor rec in recs:\n    prev = sha(prev + rec)        # locks the record before\n    chain.append([rec, prev])\nchain[1][0] = \"batch 16: paid 40000\"   # pay cut\nprev = \"0\" * 64\nfor rec, h in chain:              # the shop re-checks\n    prev = sha(prev + rec)\n    print(rec[:8], \"ok\" if prev == h else \"BROKEN\")",
+  "out": "batch 15 ok\nbatch 16 BROKEN\nbatch 17 BROKEN"
+ }
+}

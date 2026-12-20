@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token sale: what does a buyer really own? · Blockchain (GE 5B-05) · Unit III · Lecture 10</title>
+<style>
+  :root { --navy:#1B2A4A; --red:#CC2027; --grey:#6B7280; --light:#F3F4F6; --line:#D1D5DB; --navyt:#C9D0DE; --redt:#F2C4C6; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Calibri, "Segoe UI", Arial, sans-serif; color:#111827; background:#fff; }
+  header { background:var(--navy); color:#fff; padding:18px 28px; }
+  header h1 { margin:0; font-size:30px; }
+  header p { margin:6px 0 0; font-size:18px; color:#C9D1E3; }
+  main { display:grid; grid-template-columns: 1fr 1fr; gap:28px; padding:24px 28px; max-width:1300px; }
+  .panel { background:var(--light); border-radius:12px; padding:20px 24px; }
+  h2 { margin:0 0 12px; color:var(--navy); font-size:24px; }
+  label { display:block; font-size:20px; color:var(--navy); margin-top:16px; }
+  .val { font-weight:bold; font-size:24px; color:var(--red); }
+  input[type=range] { width:100%; height:28px; accent-color: var(--navy); }
+  .out { display:flex; justify-content:space-between; align-items:center; background:var(--navyt); border-radius:10px;
+         padding:12px 16px; margin:10px 0; font-size:20px; color:var(--navy); }
+  .out b { font-size:26px; }
+  .out.main { background:var(--navy); color:#fff; }
+  .bar { display:flex; height:38px; border-radius:8px; overflow:hidden; margin:14px 0 6px; font-size:16px; color:#fff; font-weight:bold; }
+  .bar div { display:flex; align-items:center; justify-content:center; white-space:nowrap; overflow:hidden; }
+  .warn { background:var(--redt); color:var(--red); border-radius:10px; padding:12px 16px; font-size:20px; font-weight:bold; margin-top:12px; }
+  button { font-size:18px; padding:8px 14px; margin:6px 6px 0 0; border:2px solid var(--navy); background:#fff; color:var(--navy);
+           border-radius:8px; cursor:pointer; }
+  button:hover { background:var(--navy); color:#fff; }
+  table { border-collapse:collapse; width:100%; font-size:18px; margin-top:8px; }
+  td, th { border:1px solid var(--line); padding:8px 10px; text-align:left; }
+  th { background:var(--navy); color:#fff; }
+  .note { font-size:16px; color:var(--grey); margin-top:10px; }
+  footer { padding:8px 28px 20px; font-size:15px; color:var(--grey); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Token sale: what does a buyer really own?</h1>
+  <p>Ganga Jute Co-op sells new tokens to raise money (example business, example numbers). Move the sliders.</p>
+</header>
+<main>
+  <section class="panel">
+    <h2>1. Set the sale</h2>
+    <label>Price of one token: <span class="val" id="vPrice"></span></label>
+    <input type="range" id="price" min="0.5" max="10" step="0.5" value="2">
+    <label>Tokens sold to buyers: <span class="val" id="vSold"></span></label>
+    <input type="range" id="sold" min="10000" max="2000000" step="10000" value="800000">
+    <label>Founders keep (share of all tokens): <span class="val" id="vFound"></span></label>
+    <input type="range" id="found" min="0" max="80" step="5" value="20">
+    <label>Tokens one buyer holds: <span class="val" id="vBuyer"></span></label>
+    <input type="range" id="buyer" min="100" max="20000" step="100" value="1000">
+    <div>
+      <button onclick="setCase(2, 800000, 20, 1000)">Case 1: ₹2, 8 lakh sold, 20%</button>
+      <button onclick="setCase(5, 200000, 50, 1000)">Case 2: ₹5, 2 lakh sold, 50%</button>
+      <button onclick="setCase(1, 1000000, 0, 1000)">Case 3: ₹1, 10 lakh sold, 0%</button>
+    </div>
+    <h2 style="margin-top:22px">Compare: a Durga Puja coupon</h2>
+    <table>
+      <tr><th></th><th>Puja coupon</th><th>Co-op token</th></tr>
+      <tr><td>Money raised</td><td>₹100 × 500 = ₹50,000</td><td id="tRaised"></td></tr>
+      <tr><td>You get</td><td>a lucky-draw ticket</td><td>a token (a utility token here)</td></tr>
+      <tr><td>Share of the club / co-op</td><td>0%</td><td>0%</td></tr>
+      <tr><td>Who checks it</td><td>the committee's register</td><td>the blockchain ledger</td></tr>
+    </table>
+  </section>
+  <section class="panel">
+    <h2>2. What comes out</h2>
+    <div class="out main"><span>Money raised (price × tokens sold)</span><b id="oRaised"></b></div>
+    <div class="out"><span>All tokens made (sold ÷ (1 − founders' share))</span><b id="oSupply"></b></div>
+    <div class="out"><span>Founders' tokens (kept free)</span><b id="oFound"></b></div>
+    <div class="out"><span>Founders' tokens at the sale price</span><b id="oFoundVal"></b></div>
+    <div class="out"><span>Your share of all tokens</span><b id="oBuyer"></b></div>
+    <div class="bar"><div id="barB" style="background:var(--navy)"></div><div id="barF" style="background:var(--red)"></div></div>
+    <div class="note">Navy: tokens sold to buyers. Red: tokens the founders keep.</div>
+    <div class="warn" id="warn"></div>
+    <div class="note">A utility token gives use of a service, not a share of the business, its profit or its looms.
+      A token that promises profit is a security token: share and bond laws apply.</div>
+  </section>
+</main>
+<footer>Blockchain (GE 5B-05) · Unit III · Lecture 10 · SKF · 3-10-token-sale-interactive.html · works offline, no internet needed.
+  All numbers are teaching examples.</footer>
+<script>
+// ---- MATH START (checked against Python by code/check_interactive.js)
+function tokenSale(price, sold, foundersPct, buyerTokens) {
+  const supply = sold / (1 - foundersPct / 100);
+  const founders = supply - sold;
+  return {
+    supply: Math.round(supply),
+    raised: Math.round(price * sold),
+    founders_tokens: Math.round(founders),
+    founders_paper_value: Math.round(price * founders),
+    buyer_pct: Math.round(100 * buyerTokens / supply * 10000) / 10000,
+  };
+}
+function inr(x) {             // Indian digit grouping: 1600000 -> 16,00,000
+  const s = String(Math.round(x));
+  if (s.length <= 3) return s;
+  let head = s.slice(0, -3); const tail = s.slice(-3); const parts = [];
+  while (head.length > 2) { parts.unshift(head.slice(-2)); head = head.slice(0, -2); }
+  if (head) parts.unshift(head);
+  return parts.join(",") + "," + tail;
+}
+// ---- MATH END
+const $ = (id) => document.getElementById(id);
+function update() {
+  const p = +$("price").value, s = +$("sold").value, f = +$("found").value, b = +$("buyer").value;
+  const r = tokenSale(p, s, f, b);
+  $("vPrice").textContent = "₹" + p; $("vSold").textContent = inr(s); $("vFound").textContent = f + "%"; $("vBuyer").textContent = inr(b);
+  $("oRaised").textContent = "₹" + inr(r.raised); $("tRaised").textContent = "₹" + p + " × " + inr(s) + " = ₹" + inr(r.raised);
+  $("oSupply").textContent = inr(r.supply); $("oFound").textContent = inr(r.founders_tokens);
+  $("oFoundVal").textContent = "₹" + inr(r.founders_paper_value); $("oBuyer").textContent = r.buyer_pct + "%";
+  const bp = 100 - f;
+  $("barB").style.width = bp + "%"; $("barB").textContent = bp >= 12 ? "buyers " + bp + "%" : "";
+  $("barF").style.width = f + "%"; $("barF").textContent = f >= 12 ? "founders " + f + "%" : "";
+  $("warn").textContent = f >= 50
+    ? "Founders keep half or more: they can sell their free tokens and the price may fall."
+    : "A buyer with " + inr(b) + " tokens paid ₹" + inr(b * p) + ". They own " + r.buyer_pct + "% of the tokens, and 0% of the co-op.";
+}
+function setCase(p, s, f, b) { $("price").value = p; $("sold").value = s; $("found").value = f; $("buyer").value = b; update(); }
+["price", "sold", "found", "buyer"].forEach((id) => $(id).addEventListener("input", update));
+update();
+</script>
+</body>
+</html>

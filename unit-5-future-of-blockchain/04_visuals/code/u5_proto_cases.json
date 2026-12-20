@@ -1,0 +1,28 @@
+{
+ "ganga": {
+  "need": true,
+  "recommended": "consortium",
+  "warnings": [],
+  "ready": true
+ },
+ "certificates": {
+  "need": false,
+  "recommended": "ordinary database",
+  "warnings": [
+   "ONE_WRITER"
+  ],
+  "ready": false
+ },
+ "rushed": {
+  "need": true,
+  "recommended": "consortium",
+  "warnings": [
+   "CHAIN_TYPE",
+   "PRIVACY",
+   "FILES",
+   "ENERGY",
+   "TOKEN"
+  ],
+  "ready": false
+ }
+}

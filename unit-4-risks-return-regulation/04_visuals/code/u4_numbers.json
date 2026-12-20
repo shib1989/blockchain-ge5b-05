@@ -1,0 +1,554 @@
+{
+ "read_on": "19 Dec 2026",
+ "read_on2": "20 Dec 2026",
+ "facts": [
+  {
+   "key": "dao",
+   "fact": "The DAO smart contract drained by a re-entrancy bug on 17 June 2016; Ethereum hard fork on 20 July 2016 (block 19,20,000); the old chain continued as Ethereum Classic. Source: The Block, article dated 18 Jun 2026 (a 10-year look back). Main use of this case is Unit III Lecture 11; Unit IV gives it one line in L13 and L16",
+   "number": "about 3.6 million ETH (about one third of the fund)",
+   "source": "https://www.theblock.co/news/ecosystems/2026-06-18-ethereum-130-million-security-fund-the-dao-hack-10-years-405248",
+   "read": "20 Dec 2026"
+  },
+  {
+   "key": "parity",
+   "fact": "Parity multi-sig wallets (Ethereum), 6 Nov 2017: a shared library contract had never been set up, so a user took ownership of it and destroyed it; every wallet that depended on it was frozen. Parity Technologies' own postmortem (Nov 2017)",
+   "number": "5,13,774 ETH frozen in 587 wallets",
+   "source": "https://medium.com/paritytech/a-postmortem-on-the-parity-multi-sig-library-self-destruct-63daca3a4cf7",
+   "read": "20 Dec 2026"
+  },
+  {
+   "key": "etc51",
+   "fact": "Ethereum Classic 51% attacks (block history rewritten) on 1 Aug 2020 and 6 Aug 2020",
+   "number": "first attack: about USD 5.6 million double-spent; second: more than 4,000 blocks reorganised",
+   "source": "https://www.theblock.co/news/ecosystems/2020-08-06-ethereum-classic-another-51-attack-74130",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "mango",
+   "fact": "Mango Markets (Oct 2022): a trader pushed up the price feed (oracle) of the MNGO token more than 13-fold in about 30 minutes, then borrowed against the fake value; CFTC press release 8647-23 dated 9 Jan 2023",
+   "number": "over USD 110 million taken",
+   "source": "https://www.cftc.gov/PressRoom/PressReleases/8647-23",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "quadriga",
+   "fact": "QuadrigaCX (Canadian crypto exchange): Ontario Securities Commission review (2020): after the co-founder died (Dec 2018) clients could not withdraw; most of the shortfall came from his fraud, not from lost keys",
+   "number": "76,000+ clients; at least CAD 169 million lost",
+   "source": "https://osc.ca/quadrigacxreport/index.html",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "tradelens",
+   "fact": "Maersk and IBM to discontinue TradeLens (announced 2018); press release 29 Nov 2022: 'the need for full global industry collaboration has not been achieved'; offline by end of Q1 2023",
+   "number": "announced 2018, closed 2023",
+   "source": "https://www.maersk.com/news/articles/2022/11/29/maersk-and-ibm-to-discontinue-tradelens",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "b3i",
+   "fact": "B3i (Blockchain Insurance Industry Initiative): begun in 2016 by five insurers and reinsurers (Aegon, Allianz, Munich Re, Swiss Re, Zurich); 10 more joined in 2017; B3i Services AG formed in Zurich in 2018; about 20 insurer investors by 2020. Funding rounds failed; in July 2022 it ceased activities and filed for insolvency: 'there was not sufficient support to continue with the venture at this stage'. Swiss Re's CFO: 'we did not see the volumes in the demand' (Insurance Journal, 29 Jul 2022)",
+   "number": "begun 2016 (5 insurers), 20 investors by 2020, insolvent Jul 2022",
+   "source": "https://www.insurancejournal.com/news/international/2022/07/29/677926.htm",
+   "read": "20 Dec 2026"
+  },
+  {
+   "key": "asx",
+   "fact": "ASX (Australian stock exchange) paused its blockchain-based CHESS replacement on 17 Nov 2022 after an independent review found 'significant challenges with the solution design'",
+   "number": "pre-tax write-off AUD 245-255 million",
+   "source": "https://mondovisione.com/media-and-resources/news/chess-replacement-asx-reassessing-financial-derecognition-20221117/",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "jasper",
+   "fact": "Project Jasper phase 2 (Bank of Canada, Payments Canada, R3 and seven commercial banks) tested a wholesale payment system on a distributed ledger. Results released 25 May 2017; Bank of Canada Senior Deputy Governor: 'a stand-alone DLT wholesale system is unlikely to match the efficiency and net benefits of a centralized system'",
+   "number": "7 banks; results 25 May 2017",
+   "source": "https://www.payments.ca/public-private-sector-digital-currency-experiment-releases-results-phase-ii",
+   "read": "20 Dec 2026"
+  },
+  {
+   "key": "bch",
+   "fact": "Bitcoin block-size dispute: years of argument over raising the 1 MB block limit ended in a hard fork on 1 Aug 2017; Bitcoin Cash split off with an 8 MB limit, Bitcoin kept 1 MB. The split was backed mainly by investors and entrepreneurs; Bitcoin's code maintainers resisted bigger blocks (MIT Technology Review, 1 Aug 2017; Fox Business, 8 Aug 2017)",
+   "number": "1 Aug 2017; 1 MB vs 8 MB",
+   "source": "https://www.technologyreview.com/2017/08/01/150196/wait-bitcoin-just-did-what/ ; https://www.foxbusiness.com/features/why-blockchains-fork-a-tale-of-two-cryptocurrencies",
+   "read": "20 Dec 2026"
+  },
+  {
+   "key": "walmart",
+   "fact": "Walmart with IBM on Hyperledger Fabric: time to trace where a mango came from",
+   "number": "about 7 days before, 2.2 seconds after",
+   "source": "https://lfdecentralizedtrust.org/case-studies/walmart-case-study",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "rbi2018",
+   "fact": "RBI circular of 6 April 2018 told banks to stop serving virtual-currency businesses; the Supreme Court set it aside on 4 March 2020 (Internet and Mobile Association of India v. RBI)",
+   "number": "ban 2018, set aside 2020",
+   "source": "https://api.sci.gov.in/supremecourt/2018/19230/19230_2018_4_1501_21151_Judgement_04-Mar-2020.pdf ; https://cms.law/en/int/legal-updates/supreme-court-of-india-lifts-ban-on-cryptocurrency-exchanges",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "tax30",
+   "fact": "Income from transfer of a VDA (virtual digital asset) taxed at a flat 30% (plus surcharge and cess); only cost of buying may be deducted; losses cannot be set off. Section 115BBH, inserted by Finance Act 2022, w.e.f. 1-4-2023 (assessment year 2023-24, so income of FY 2022-23)",
+   "number": "30%",
+   "source": "https://www.incometaxindia.gov.in/w/section-115bbh ; https://www.incometaxindia.gov.in/documents/20117/42998/Taxation-of-Virtual-Digital-Asset-VDA_2026-01-06_06-43-57_cfe04a_en.pdf/153706c8-7b5c-77d4-fc56-624c50ece1b0",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "tds1",
+   "fact": "1% TDS (tax deducted at source) on payment for transfer of a VDA, Section 194S, w.e.f. 1-7-2022; no TDS up to Rs 50,000 a year for specified persons, Rs 10,000 for others",
+   "number": "1%",
+   "source": "https://www.incometaxindia.gov.in/w/section-194s",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "ita2025",
+   "fact": "Income-tax Act, 2025 in force from 1 April 2026 (replaces the 1961 Act). A news report of 22 Sep 2026 says the 30% tax and 1% TDS are unchanged; a tax-law website maps VDA tax to section 194 and VDA TDS to section 393 of the new Act (please check with the official text)",
+   "number": "from 1 Apr 2026",
+   "source": "https://www.incometaxindia.gov.in/w/income-tax-act-2025-comes-into-force-from-1st-april-2026 ; https://www.aaptaxlaw.com/income-tax-act-2025/crypto-vda-tax-income-tax-act-2025-section-194-tds-393-reporting-509.html ; https://www.analyticsinsight.net/news/india-keeps-30-crypto-tax-as-new-vda-reporting-rules-take-effect",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "fiu",
+   "fact": "VDA service providers (crypto exchanges, wallet keepers) brought under the anti-money-laundering law PMLA in March 2023; they must register with FIU-IND (Financial Intelligence Unit-India), offshore ones too. PIB 28 Dec 2023: 31 registered; show-cause notices to 9 offshore exchanges",
+   "number": "March 2023; 31 registered; 9 notices",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=1991372",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "erw",
+   "fact": "RBI wholesale digital rupee pilot (e₹-W) began 1 Nov 2022 with 9 banks (settling government bond trades)",
+   "number": "1 Nov 2022, 9 banks",
+   "source": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=54616",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "err",
+   "fact": "RBI retail digital rupee pilot (e₹-R) began 1 Dec 2022 in Mumbai, New Delhi, Bengaluru, Bhubaneswar; 4 banks in the first phase",
+   "number": "1 Dec 2022",
+   "source": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=54773",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "nbf",
+   "fact": "MeitY launched the National Blockchain Framework (Vishvasya stack, NBFLite sandbox, Praamaanik) on 4 Sep 2024; hosted at NIC data centres in Bhubaneswar, Pune and Hyderabad",
+   "number": "4 Sep 2024",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2051934",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "nbf_use",
+   "fact": "PIB backgrounder 24 Oct 2025: more than 34 crore documents verified on the framework (as of 21 Oct 2025); TRAI's telecom DLT (for business SMS senders) covers more than 1.13 lakh entities",
+   "number": "34 crore documents; 1.13 lakh entities",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2182023",
+   "read": "19 Dec 2026"
+  },
+  {
+   "key": "nolaw",
+   "fact": "As of Dec 2026 India has no dedicated crypto law: VDAs are covered by tax and anti-money-laundering rules (30% tax and 1% TDS carried into the Income-tax Act 2025). On 16 Dec 2026 Parliament's Standing Committee on Finance adopted a report on crypto and VDAs; its chair said the panel does not recommend legalising VDAs at present (The Crypto Times, 17 Dec 2026). Earlier, in Jul 2026, a panel had backed an interim framework through self-regulatory bodies (Inc42, 25 Jul 2026)",
+   "number": "no full law yet (Dec 2026)",
+   "source": "https://www.cryptotimes.io/2026/12/17/india-shouldnt-legalise-crypto-yet-parliament-panel-clears-vda-report-chief-flags-wrong-step/ ; https://inc42.com/features/can-parliamentary-panels-latest-recommendations-break-crypto-policy-deadlock/",
+   "read": "20 Dec 2026"
+  },
+  {
+   "key": "mica",
+   "fact": "EU MiCA (Markets in Crypto-Assets Regulation, (EU) 2023/1114): applies from 30 Dec 2024; its stablecoin titles (III and IV) from 30 Jun 2024",
+   "number": "30 Dec 2024",
+   "source": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-149-entry-force-and-application",
+   "read": "19 Dec 2026"
+  }
+ ],
+ "L13": {
+  "risks": [
+   {
+    "id": "R1",
+    "name": "Wrong data typed in",
+    "family": "People",
+    "L": 4,
+    "I": 4,
+    "score": 16,
+    "band": "High",
+    "owner": "Co-op secretary",
+    "action": "Photo + supervisor check",
+    "L2": 2,
+    "I2": 4,
+    "score2": 8,
+    "band2": "Medium"
+   },
+   {
+    "id": "R2",
+    "name": "Exporter will not join",
+    "family": "Business",
+    "L": 3,
+    "I": 5,
+    "score": 15,
+    "band": "High",
+    "owner": "Co-op board",
+    "action": "Pilot + share savings",
+    "L2": 2,
+    "I2": 5,
+    "score2": 10,
+    "band2": "Medium"
+   },
+   {
+    "id": "R3",
+    "name": "Payment-rule bug",
+    "family": "Technical",
+    "L": 2,
+    "I": 5,
+    "score": 10,
+    "band": "Medium",
+    "owner": "IT partner",
+    "action": "Outside code audit",
+    "L2": 1,
+    "I2": 5,
+    "score2": 5,
+    "band2": "Medium"
+   },
+   {
+    "id": "R4",
+    "name": "Weaver loses phone key",
+    "family": "Security",
+    "L": 4,
+    "I": 2,
+    "score": 8,
+    "band": "Medium",
+    "owner": "Co-op secretary",
+    "action": "Key backup at co-op",
+    "L2": 2,
+    "I2": 2,
+    "score2": 4,
+    "band2": "Low"
+   },
+   {
+    "id": "R5",
+    "name": "Token rules change",
+    "family": "Legal",
+    "L": 2,
+    "I": 3,
+    "score": 6,
+    "band": "Medium",
+    "owner": "Co-op board",
+    "action": "Pay in rupees by UPI",
+    "L2": 1,
+    "I2": 3,
+    "score2": 3,
+    "band2": "Low"
+   },
+   {
+    "id": "R6",
+    "name": "51% attack on chain",
+    "family": "Security",
+    "L": 1,
+    "I": 4,
+    "score": 4,
+    "band": "Low",
+    "owner": "IT partner",
+    "action": "Known members only",
+    "L2": 1,
+    "I2": 4,
+    "score2": 4,
+    "band2": "Low"
+   }
+  ],
+  "top": "R1",
+  "max_before": 16,
+  "max_after": 10,
+  "total_before": 59,
+  "total_after": 34,
+  "n_high": 2,
+  "n_high_after": 0,
+  "py": {
+   "code": "# Risk register for the example co-op: score = likelihood x impact (1 to 5 each)\nrisks = {\"Wrong data typed in\": (4, 4), \"Exporter will not join\": (3, 5),\n         \"Payment-rule bug\": (2, 5), \"Weaver loses phone key\": (4, 2),\n         \"Token rules change\": (2, 3), \"51% attack on chain\": (1, 4)}\n\ndef band(score):                      # the colour on the risk matrix\n    return \"High\" if score >= 15 else \"Medium\" if score >= 5 else \"Low\"\n\nranked = sorted(risks.items(), key=lambda kv: -kv[1][0] * kv[1][1])\nfor name, (lik, imp) in ranked:\n    s = lik * imp\n    print(f\"{name:24s} {lik} x {imp} = {s:2d}  {band(s)}\")",
+   "out": "Wrong data typed in      4 x 4 = 16  High\nExporter will not join   3 x 5 = 15  High\nPayment-rule bug         2 x 5 = 10  Medium\nWeaver loses phone key   4 x 2 =  8  Medium\nToken rules change       2 x 3 =  6  Medium\n51% attack on chain      1 x 4 =  4  Low"
+  }
+ },
+ "L14": {
+  "setup": 600000,
+  "run": 150000,
+  "bags": 24000,
+  "premium": 10,
+  "benefits": {
+   "Price premium": 240000,
+   "Less paperwork": 60000,
+   "Fewer disputes": 100000
+  },
+  "benefit": 400000,
+  "net": 250000,
+  "payback": 2.4,
+  "rate": 0.1,
+  "years": 5,
+  "df": [
+   0.909,
+   0.826,
+   0.751,
+   0.683,
+   0.621
+  ],
+  "pv": [
+   227273,
+   206612,
+   187829,
+   170753,
+   155230
+  ],
+  "npv": 347697,
+  "cum": [
+   -600000,
+   -350000,
+   -100000,
+   150000,
+   400000,
+   650000
+  ],
+  "score": [
+   [
+    "Buyers want proof",
+    30,
+    4
+   ],
+   [
+    "Saves money",
+    25,
+    3
+   ],
+   [
+    "Partners ready",
+    25,
+    2
+   ],
+   [
+    "Rules are clear",
+    20,
+    4
+   ]
+  ],
+  "value_score": 65.0,
+  "net0": 10000,
+  "payback0": 60.0,
+  "npv0": -562092,
+  "dec_before": "PILOT FIRST",
+  "dec_after": "GO",
+  "dec_zero": "WAIT",
+  "py": {
+   "code": "# Payback and NPV for the example co-op (all amounts in rupees)\nsetup, running = 600000, 150000           # one-time cost, cost every year\nbenefit = 240000 + 60000 + 100000         # premium + paperwork + disputes\nnet = benefit - running                   # money saved each year\nprint(\"Net saving per year (lakh):\", net / 100000)\nprint(\"Payback (years):\", setup / net)\n\nrate, npv = 0.10, -setup                  # 10% a year, a stated rate\nfor year in range(1, 6):                  # five years\n    npv += net / (1 + rate) ** year       # later money is worth less today\nprint(\"NPV at 10% over 5 years (lakh):\", round(npv / 100000, 2))",
+   "out": "Net saving per year (lakh): 2.5\nPayback (years): 2.4\nNPV at 10% over 5 years (lakh): 3.48"
+  },
+  "cases": [
+   {
+    "name": "example co-op, after actions",
+    "setup": 600000,
+    "run": 150000,
+    "benefit": 400000,
+    "rate": 0.1,
+    "years": 5,
+    "scores": [
+     4,
+     3,
+     2,
+     4
+    ],
+    "risks": [
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      1,
+      5
+     ]
+    ]
+   },
+   {
+    "name": "example co-op, before actions",
+    "setup": 600000,
+    "run": 150000,
+    "benefit": 400000,
+    "rate": 0.1,
+    "years": 5,
+    "scores": [
+     4,
+     3,
+     2,
+     4
+    ],
+    "risks": [
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      2,
+      5
+     ]
+    ]
+   },
+   {
+    "name": "no price premium, risky",
+    "setup": 600000,
+    "run": 150000,
+    "benefit": 160000,
+    "rate": 0.1,
+    "years": 5,
+    "scores": [
+     2,
+     2,
+     2,
+     3
+    ],
+    "risks": [
+     [
+      4,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      2,
+      5
+     ]
+    ]
+   }
+  ],
+  "case_results": [
+   {
+    "net": 250000,
+    "payback": 2.4,
+    "npv": 347696.69,
+    "score": 65.0,
+    "max_risk": 10,
+    "decision": "GO"
+   },
+   {
+    "net": 250000,
+    "payback": 2.4,
+    "npv": 347696.69,
+    "score": 65.0,
+    "max_risk": 16,
+    "decision": "PILOT FIRST"
+   },
+   {
+    "net": 10000,
+    "payback": 60.0,
+    "npv": -562092.13,
+    "score": 44.0,
+    "max_risk": 16,
+    "decision": "NO-GO"
+   }
+  ]
+ },
+ "L15": {
+  "stake": [
+   {
+    "name": "Co-op board",
+    "power": 8,
+    "interest": 9,
+    "side": "gains",
+    "why": "proof of origin wins orders",
+    "quad": "Manage closely"
+   },
+   {
+    "name": "Kolkata exporter",
+    "power": 9,
+    "interest": 4,
+    "side": "loses",
+    "why": "price gap becomes visible",
+    "quad": "Keep satisfied"
+   },
+   {
+    "name": "Shops abroad",
+    "power": 8,
+    "interest": 3,
+    "side": "gains",
+    "why": "proof without paperwork",
+    "quad": "Keep satisfied"
+   },
+   {
+    "name": "40 weavers",
+    "power": 3,
+    "interest": 8,
+    "side": "gains",
+    "why": "see fair pay on time",
+    "quad": "Keep informed"
+   },
+   {
+    "name": "Co-op secretary",
+    "power": 4,
+    "interest": 7,
+    "side": "loses",
+    "why": "more data work at first",
+    "quad": "Keep informed"
+   },
+   {
+    "name": "Local bank",
+    "power": 3,
+    "interest": 3,
+    "side": "gains",
+    "why": "cleaner records for loans",
+    "quad": "Monitor"
+   }
+  ],
+  "pilot": {
+   "weavers": 5,
+   "months": 3,
+   "bags": 600,
+   "rows": [
+    [
+     "Hours to answer a buyer's 'where was this made?'",
+     72,
+     0.5
+    ],
+    [
+     "Disputes about a shipment",
+     4,
+     1
+    ],
+    [
+     "Weavers paid within 7 days (%)",
+     60,
+     95
+    ]
+   ]
+  },
+  "pilot_cost": 150000,
+  "py": {
+   "code": "# Power-interest map: where does each example stakeholder sit? (1 to 10)\npeople = {\"Co-op board\": (8, 9), \"Kolkata exporter\": (9, 4),\n          \"Shops abroad\": (8, 3), \"40 weavers\": (3, 8),\n          \"Co-op secretary\": (4, 7), \"Local bank\": (3, 3)}\n\ndef box(power, interest):\n    if power >= 6 and interest >= 6: return \"Manage closely\"\n    if power >= 6: return \"Keep satisfied\"\n    if interest >= 6: return \"Keep informed\"\n    return \"Monitor\"\n\nfor name, (p, i) in people.items():\n    print(f\"{name:17s} power {p}, interest {i} -> {box(p, i)}\")",
+   "out": "Co-op board       power 8, interest 9 -> Manage closely\nKolkata exporter  power 9, interest 4 -> Keep satisfied\nShops abroad      power 8, interest 3 -> Keep satisfied\n40 weavers        power 3, interest 8 -> Keep informed\nCo-op secretary   power 4, interest 7 -> Keep informed\nLocal bank        power 3, interest 3 -> Monitor"
+  }
+ },
+ "L16": {
+  "board": [
+   "Co-op",
+   "Exporter",
+   "Shop A",
+   "Shop B",
+   "Bank"
+  ],
+  "upgrade_need": 4,
+  "join_need": 3,
+  "seats": 5,
+  "dispute_days": 30,
+  "tax": {
+   "buy": 50000,
+   "sell": 60000,
+   "gain": 10000,
+   "tax": 3000,
+   "tds": 600,
+   "other_loss": 2000,
+   "balance": 2400
+  },
+  "py": {
+   "code": "# Riya's toy crypto sum under India's VDA rules (teaching example, not tax advice)\nbought, sold = 50000, 60000      # rupees\nother_coin_loss = 2000           # a loss on another coin\n\ngain = sold - bought             # only the buying cost may be subtracted\ntax = 0.30 * gain                # flat 30% (plus cess, not shown)\ntds = 0.01 * sold                # 1% cut at the time of sale\nprint(\"Gain:\", gain)\nprint(\"Tax at 30%:\", round(tax))\nprint(\"TDS already cut:\", round(tds))\nprint(\"Still to pay:\", round(tax - tds))\nprint(\"Loss on other coin set off?\", \"No - not allowed\")",
+   "out": "Gain: 10000\nTax at 30%: 3000\nTDS already cut: 600\nStill to pay: 2400\nLoss on other coin set off? No - not allowed"
+  }
+ }
+}

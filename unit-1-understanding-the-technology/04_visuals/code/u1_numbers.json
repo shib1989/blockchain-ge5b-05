@@ -1,0 +1,1156 @@
+{
+ "facts": [
+  {
+   "key": "whitepaper",
+   "fact": "Bitcoin white paper posted by Satoshi Nakamoto (pen-name)",
+   "number": "31 Oct 2008",
+   "source": "https://www.weforum.org/stories/all/bitcoin-is-ten-years-old-this-is-how-it-began-and-where-its-headed/ ; paper: https://bitcoin.org/bitcoin.pdf",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "genesis",
+   "fact": "Bitcoin genesis block (block 0) mined; carries The Times headline 'Chancellor on brink of second bailout for banks'",
+   "number": "3 Jan 2009",
+   "source": "https://help.blockstream.com/education/fundamentals/getting-started/who-created-bitcoin",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "ethereum",
+   "fact": "Ethereum main network launched (genesis block mined)",
+   "number": "30 Jul 2015",
+   "source": "https://ethereum.org/en/ethereum-history-founder-and-ownership/ ; https://blog.ethereum.org/2015/07/30/ethereum-launches/",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "hyperledger",
+   "fact": "Linux Foundation announces the Hyperledger project: open-source ledger for business (founding names incl. Accenture, IBM, Intel, J.P. Morgan)",
+   "number": "17 Dec 2015",
+   "source": "https://www.linuxfoundation.org/press/press-release/linux-foundation-unites-industry-leaders-to-advance-blockchain-technology",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "merge",
+   "fact": "Ethereum moves from proof of work to proof of stake (The Merge); energy use cut by about 99.95%",
+   "number": "15 Sep 2022",
+   "source": "https://ethereum.org/content/roadmap/merge/index.md",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "erupee_w",
+   "fact": "RBI digital rupee wholesale pilot (e₹-W) starts; government-securities settlement; 9 banks",
+   "number": "1 Nov 2022",
+   "source": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=54616",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "erupee_r",
+   "fact": "RBI digital rupee retail pilot (e₹-R) starts; digital token that represents legal tender; 4 banks, 4 cities first",
+   "number": "1 Dec 2022",
+   "source": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=54773",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "vda_tax",
+   "fact": "Income from transfer of virtual digital assets taxed at 30% (plus surcharge and cess), no deduction except cost; losses not set off (sec. 115BBH, Finance Act 2022); 1% TDS (sec. 194S)",
+   "number": "30%",
+   "source": "https://incometaxindia.gov.in/w/taxation-of-virtual-digital-asset-vda-",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "upi_nov26",
+   "fact": "UPI payments in November 2026 (NPCI data)",
+   "number": "24.72 billion, ₹31.13 lakh crore",
+   "source": "https://inc42.com/buzz/upi-transactions-fall-2-9-mom-to-24-72-bn-in-november/",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "mkt_fbi",
+   "fact": "Blockchain market 2025, Fortune Business Insights; North America 43.80%",
+   "number": "USD 31.18 bn",
+   "source": "https://www.fortunebusinessinsights.com/industry-reports/blockchain-technology-market-100072",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "mkt_gvr",
+   "fact": "Blockchain market 2025, Grand View Research; North America 37.2%",
+   "number": "USD 57.7 bn",
+   "source": "https://www.grandviewresearch.com/industry-analysis/blockchain-technology-market",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "mkt_mordor",
+   "fact": "Blockchain market 2025, Mordor Intelligence; North America 34.05%; Asia-Pacific fastest (63.4% CAGR to 2031)",
+   "number": "USD 24.46 bn",
+   "source": "https://www.mordorintelligence.com/industry-reports/blockchain-technology-market",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "mkt_gmi",
+   "fact": "Blockchain market 2025, Global Market Insights; North America 39.00%; Asia Pacific fastest growing",
+   "number": "USD 38.00 bn",
+   "source": "https://www.gminsights.com/industry-analysis/blockchain-technology-market",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "longbc",
+   "fact": "Long Island Iced Tea Co. announced a 'pivot' to blockchain (renamed Long Blockchain, Dec 2017); stock spiked more than 380% intraday; SEC later charged insider trading (2021)",
+   "number": "380%",
+   "source": "https://www.sec.gov/news/press-release/2021-121",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "etc51",
+   "fact": "51% attack on Ethereum Classic detected by Coinbase on 5 Jan 2019: 12 double spends, 2,19,500 ETC (~USD 1.1 million)",
+   "number": "2,19,500 ETC",
+   "source": "https://medium.com/the-coinbase-blog/ethereum-classic-etc-is-currently-being-51-attacked-33be13ce32de",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "lost_btc",
+   "fact": "Chainalysis estimate (2017): 2.78 to 3.79 million bitcoins lost, 17% to 23% of bitcoins then existing",
+   "number": "2.78-3.79 million",
+   "source": "https://fortune.com/2017/11/25/lost-bitcoins",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "dpdp12",
+   "fact": "Digital Personal Data Protection Act 2023, section 12: right to correction and erasure of personal data",
+   "number": "sec. 12",
+   "source": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "walmart",
+   "fact": "Walmart with IBM on Hyperledger Fabric: tracing US mangoes went from almost 7 days to 2.2 seconds (projects announced Oct 2016)",
+   "number": "7 days -> 2.2 s",
+   "source": "https://lfdecentralizedtrust.org/case-studies/walmart-case-study",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "tradelens",
+   "fact": "Maersk and IBM discontinue TradeLens: 'full global industry collaboration has not been achieved'; offline by end of Q1 2023",
+   "number": "29 Nov 2022",
+   "source": "https://www.maersk.com/news/articles/2022/11/29/maersk-and-ibm-to-discontinue-tradelens",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "pbft",
+   "fact": "PBFT (practical Byzantine fault tolerance), Castro & Liskov, OSDI 1999: works with n = 3f + 1 members when at most f are faulty",
+   "number": "3f + 1",
+   "source": "Castro & Liskov, Practical Byzantine Fault Tolerance, OSDI 1999 (pmg.csail.mit.edu/papers/osdi99.pdf)",
+   "read": "2026-12-19"
+  },
+  {
+   "key": "btc_conf",
+   "fact": "Bitcoin white paper: a new block about every 10 minutes; the paper's table shows the attacker's chance falls fast as more blocks are added (z = 6 gives under 0.1% at 10% attacker power)",
+   "number": "10 min; 6 blocks",
+   "source": "https://bitcoin.org/bitcoin.pdf (sections 4 and 11)",
+   "read": "2026-12-19"
+  }
+ ],
+ "market": {
+  "year": 2025,
+  "est": [
+   [
+    "Mordor Intelligence",
+    24.46
+   ],
+   [
+    "Fortune Business Insights",
+    31.18
+   ],
+   [
+    "Global Market Insights",
+    38.0
+   ],
+   [
+    "Grand View Research",
+    57.7
+   ]
+  ],
+  "na_share": [
+   [
+    "Mordor Intelligence",
+    34.05
+   ],
+   [
+    "Grand View Research",
+    37.2
+   ],
+   [
+    "Global Market Insights",
+    39.0
+   ],
+   [
+    "Fortune Business Insights",
+    43.8
+   ]
+  ],
+  "apac_fastest": [
+   "Mordor Intelligence",
+   "Global Market Insights"
+  ],
+  "low": 24.46,
+  "high": 57.7,
+  "ratio": 2.4
+ },
+ "players": {
+  "lists": {
+   "Fortune Business Insights": [
+    "Wipro",
+    "Accenture",
+    "Infosys",
+    "IBM",
+    "Oracle",
+    "Tech Mahindra",
+    "TCS",
+    "Toshiba",
+    "Consensys",
+    "LeewayHertz",
+    "NTT",
+    "Ripple",
+    "EY",
+    "AWS",
+    "Alibaba Cloud",
+    "HPE",
+    "SAP",
+    "Block",
+    "Nadcab Labs"
+   ],
+   "Grand View Research": [
+    "IBM",
+    "Microsoft",
+    "Linux Foundation",
+    "Blockchain Tech",
+    "Chain",
+    "Circle",
+    "Deloitte",
+    "Digital Asset",
+    "Global Arena",
+    "Monax",
+    "Ripple"
+   ],
+   "Mordor Intelligence": [
+    "AWS",
+    "Microsoft",
+    "IBM",
+    "Oracle",
+    "SAP"
+   ],
+   "Global Market Insights": [
+    "IBM",
+    "AWS",
+    "Microsoft",
+    "Accenture",
+    "Oracle"
+   ]
+  },
+  "count": {
+   "Wipro": 1,
+   "Accenture": 2,
+   "Infosys": 1,
+   "IBM": 4,
+   "Oracle": 3,
+   "Tech Mahindra": 1,
+   "TCS": 1,
+   "Toshiba": 1,
+   "Consensys": 1,
+   "LeewayHertz": 1,
+   "NTT": 1,
+   "Ripple": 2,
+   "EY": 1,
+   "AWS": 3,
+   "Alibaba Cloud": 1,
+   "HPE": 1,
+   "SAP": 2,
+   "Block": 1,
+   "Nadcab Labs": 1,
+   "Microsoft": 3,
+   "Linux Foundation": 1,
+   "Blockchain Tech": 1,
+   "Chain": 1,
+   "Circle": 1,
+   "Deloitte": 1,
+   "Digital Asset": 1,
+   "Global Arena": 1,
+   "Monax": 1
+  },
+  "top": [
+   "IBM",
+   "AWS",
+   "Microsoft",
+   "Oracle",
+   "Accenture",
+   "Ripple",
+   "SAP"
+  ],
+  "india_it": [
+   "TCS",
+   "Infosys",
+   "Wipro",
+   "Tech Mahindra"
+  ]
+ },
+ "how": {
+  "target": "000",
+  "header_format": "block i | prev <64 hex> | time <time> | root <64 hex> | target 000 | nonce n",
+  "people": {
+   "Riya": {
+    "private": "2aaca7eb506afd8dfa591befffcd6f0a7b9ce53813c3a7379d6f1c22487e4f99",
+    "public": "0300a46776da6c9fe591ea0264dc764513712ae2cac1d1d4d1f992b7b748fe0b01",
+    "address": "87ba8517aa"
+   },
+   "Arif": {
+    "private": "8ad133805b0c93076cc3bf1443be4c41e5cb0c8be7b59bfd597c394a6aadd856",
+    "public": "033f37dd68d16d062f10842832e59e907fef83d36907245fbb65265b9536e2ce62",
+    "address": "90397b66be"
+   },
+   "Mina": {
+    "private": "fd8abaa99af1f1acedbc594ebb85a38bd20acfe8a0f8f854c2f960bed68c0706",
+    "public": "02cdf50937c7399c4302d169e18809dc38889985185d790801a4bb6a05389220c1",
+    "address": "1c652e5f29"
+   },
+   "Tapan": {
+    "private": "8fdaf06139d7313aebe095eb726ff1f4fc1f82eee79dd55c183a7509dd58168f",
+    "public": "0398fa1dc9a830e0b3627e838dc9da95f129bccb7c7a2e0d488a0aef5a3bb6dd8e",
+    "address": "128f16f908"
+   }
+  },
+  "hash_demo": {
+   "a": "Riya pays Arif 500",
+   "b": "Riya pays Arif 501",
+   "ha": "0d6c2ab5562d123438fa943b2a4bdfa188756f8756420e1471b71d94fcd2b82c",
+   "hb": "a033ec8a9b248dc5f850a007fbcb2d1ca7cba1ce53e67f239585f3af24c2536b",
+   "changed": 59
+  },
+  "sign_demo": {
+   "msg": "Riya pays Arif 500",
+   "sig": "304402204d94f092739cfe597b4064766906c70079ccb5e094c1ec46f6da361a8691365202202b5f57bcf75e1bbc207e70eb5df54d2627d7366ff9e68d9ff4639bf4e62d03b7",
+   "sig_bytes": 70,
+   "ok_same": true,
+   "changed_msg": "Riya pays Arif 5000",
+   "ok_changed": false,
+   "ok_wrong_key": false
+  },
+  "sigs": {
+   "Riya pays Arif 500": "304402204d94f092739cfe597b4064766906c70079ccb5e094c1ec46f6da361a8691365202202b5f57bcf75e1bbc207e70eb5df54d2627d7366ff9e68d9ff4639bf4e62d03b7",
+   "Arif pays Mina 200": "3044022076951fcd231a4a5d2bdc30746fec69e2211ccc28a0ea43766fdab41614e87ac502207d6c6efe80a86f87a82140659ca9d2309a97ff88257d58ad8b0917d2a82b6c46",
+   "Mina pays Tapan 100": "3046022100aadb8f18b8840718a1c86631075cd7658905ddca8248f6b4067adfe63a18c7da0221008b491d62804a8cf0e68a03007375a2f0b2d96cc1b8023003e6307e75577a8107",
+   "Tapan pays Riya 50": "3046022100e537313a35e6e246f6abe89a11bd2df614a6b7a1443e72bcbd01b488d02c81ad022100ebf5aa1c174bfc9898511a9e1bc720143ee938e36913a57765b704eb0a94f008",
+   "Riya pays Mina 30": "304402203cf6f938b48efc624bb8485812a5848c756f4b2d7cf49b1f36e0e2ab65f6facc02201fcd0e4e2b2dfbacc7db2264bd116adad8e82d8a3e800f1f799e6d69690d75d0",
+   "Arif pays Tapan 100": "304402207edd26e1ef28d7f2e2a4a746a2fef5c4376c0732cc6aa5cb9e2e13d2bbb942fc02200281f3ac2e9d8c446cb12987394b523dbebd13b624b3e7702797e5d848b01991",
+   "Mina pays Riya 20": "304602210089c0d03c11c14e6c5965ce6354ab75cd99222c745a166fe6fa22b1e2625bace7022100d989f7e093cbf2516bd079aae546258c87bfcd1a19348ca0540ee75934e3ecaa"
+  },
+  "pool": [
+   "Riya pays Arif 500",
+   "Arif pays Mina 200",
+   "Mina pays Tapan 100",
+   "Tapan pays Riya 50",
+   "Riya pays Mina 30"
+  ],
+  "genesis": {
+   "i": 0,
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "time": "2026-12-20 09:50",
+   "txs": [
+    "new coins to Riya 1000"
+   ],
+   "root": "835541094c127e71a84fa35d282fa7a728939cd0b7e3b6b7ff5aa0e1a52a2295",
+   "tree": [
+    [
+     "835541094c127e71a84fa35d282fa7a728939cd0b7e3b6b7ff5aa0e1a52a2295"
+    ]
+   ],
+   "nonce": 566,
+   "tries": 567,
+   "hash": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+   "header": "block 0 | prev 0000000000000000000000000000000000000000000000000000000000000000 | time 2026-12-20 09:50 | root 835541094c127e71a84fa35d282fa7a728939cd0b7e3b6b7ff5aa0e1a52a2295 | target 000 | nonce 566",
+   "first_tries": [
+    {
+     "nonce": 0,
+     "hash": "80bcf81acd5e5c3371688cb87d47da34818613308576482f12e3300c32e9b717"
+    },
+    {
+     "nonce": 1,
+     "hash": "83caf0480ad2e080aaea5505a94bce40322c2b142bced1c8536e0212e6b0c0bd"
+    },
+    {
+     "nonce": 2,
+     "hash": "7f27eb5380d5258924d34f5aa72d7ea61fc9c79af3a6041304dbbe13fd97d71a"
+    },
+    {
+     "nonce": 3,
+     "hash": "be869884dcf045a00b5c458e73faccff4c42575a9c3da9a2390f51977524e05d"
+    }
+   ]
+  },
+  "b1": {
+   "i": 1,
+   "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+   "time": "2026-12-20 10:00",
+   "txs": [
+    "Riya pays Arif 500",
+    "Arif pays Mina 200",
+    "Mina pays Tapan 100",
+    "Tapan pays Riya 50"
+   ],
+   "root": "0c34ea6081c1a08051ea4dff58522ae627882498025d5e9b7ae55eb370f67690",
+   "tree": [
+    [
+     "0d6c2ab5562d123438fa943b2a4bdfa188756f8756420e1471b71d94fcd2b82c",
+     "6668fa187e2dc977feb6376cff45e81bb3478e352e3d05b7d7545da553b4acf0",
+     "c77c618651f8f75b72731eb6439a577f6c663d53358ddc9772723348ae587da5",
+     "6ae7fa4654754b2d5572b86d549a3c9e4d632f8475613bc0bac82012b31e423d"
+    ],
+    [
+     "3ac4394f7cc639bab69ce4b422dfb82e657d90e6809d8b3137cff82a736fd031",
+     "b62a535da9c859084a49eb824116df3007051a56b1a66d134d3f6b4ae8b48f8a"
+    ],
+    [
+     "0c34ea6081c1a08051ea4dff58522ae627882498025d5e9b7ae55eb370f67690"
+    ]
+   ],
+   "nonce": 1619,
+   "tries": 1620,
+   "hash": "0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec",
+   "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root 0c34ea6081c1a08051ea4dff58522ae627882498025d5e9b7ae55eb370f67690 | target 000 | nonce 1619",
+   "first_tries": [
+    {
+     "nonce": 0,
+     "hash": "2ba5826271ee7c0c4114fc425956d5b1774ebe12f4efedceac606d5555c09b80"
+    },
+    {
+     "nonce": 1,
+     "hash": "c17445b9bee7090b1c0b49690d8e3cf096759803cb0d6a43d89814dea236bec9"
+    },
+    {
+     "nonce": 2,
+     "hash": "99d6abadc9deaf05f7d744a4a2a3dd49198708911d62748729c5ab0363461f39"
+    },
+    {
+     "nonce": 3,
+     "hash": "e74bb846f9cf019c7c613b7f299c87ab630297bb30e338d782daf1630a506417"
+    }
+   ]
+  },
+  "b1b": {
+   "i": 1,
+   "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+   "time": "2026-12-20 10:00",
+   "txs": [
+    "Riya pays Arif 500",
+    "Riya pays Mina 30"
+   ],
+   "root": "e398deb66ec34f60193fcc3bcaa475d4656f2f1c682f4145e47f573af355a2df",
+   "tree": [
+    [
+     "0d6c2ab5562d123438fa943b2a4bdfa188756f8756420e1471b71d94fcd2b82c",
+     "4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05"
+    ],
+    [
+     "e398deb66ec34f60193fcc3bcaa475d4656f2f1c682f4145e47f573af355a2df"
+    ]
+   ],
+   "nonce": 539,
+   "tries": 540,
+   "hash": "000131dd9c48e0f8b40fc39dbacfd57449150510584171ff04b2ad3acecfafb7",
+   "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root e398deb66ec34f60193fcc3bcaa475d4656f2f1c682f4145e47f573af355a2df | target 000 | nonce 539",
+   "first_tries": [
+    {
+     "nonce": 0,
+     "hash": "ddf46e801d7ab8dfee61a7b3713de3df55e4333add7d11ba89241f3606c38fa6"
+    },
+    {
+     "nonce": 1,
+     "hash": "17f49e16ebab0fc26defac479e9b028fe97eefd70f5ff5347e371f55a376377d"
+    },
+    {
+     "nonce": 2,
+     "hash": "a977eb922930ccd92de57d2274f5b2bd6bbbc0d1b3f3edc4f5a44329ccbe2c09"
+    },
+    {
+     "nonce": 3,
+     "hash": "4ad888906981c8b3582e35f46a16bd009be897fc505a59bee73f00eb0695d45c"
+    }
+   ]
+  },
+  "b2": {
+   "i": 2,
+   "prev": "0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec",
+   "time": "2026-12-20 10:10",
+   "txs": [
+    "Arif pays Tapan 100",
+    "Mina pays Riya 20"
+   ],
+   "root": "1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b",
+   "tree": [
+    [
+     "757516fa0b907339e37fdadb96a6b5f39267f5ccfd4d6f1c250af28a2c42eb3d",
+     "46348fcd24d0c8324ca509758d4de308a9600bddf2fac8d0fdb9bb02fb43070e"
+    ],
+    [
+     "1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b"
+    ]
+   ],
+   "nonce": 3190,
+   "tries": 3191,
+   "hash": "000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2",
+   "header": "block 2 | prev 0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec | time 2026-12-20 10:10 | root 1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b | target 000 | nonce 3190",
+   "first_tries": [
+    {
+     "nonce": 0,
+     "hash": "74d980cbb69a21b7351b10b55529042cba2c4672860cacef8359c2bae2c950e4"
+    },
+    {
+     "nonce": 1,
+     "hash": "715b025b1b736735018214701d6209605fbcb7e8cca8504469c4d87aab241207"
+    },
+    {
+     "nonce": 2,
+     "hash": "0e7e277a0bc9cd4d50f8497686a09a1254674734d05552dfc0e5b97076937874"
+    },
+    {
+     "nonce": 3,
+     "hash": "acd407ef7626bc251ef621d3e14f335dac66dacd7cdccf6de210dac3fc4e85ec"
+    }
+   ]
+  },
+  "b3": {
+   "i": 3,
+   "prev": "000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2",
+   "time": "2026-12-20 10:20",
+   "txs": [
+    "Riya pays Mina 30"
+   ],
+   "root": "4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05",
+   "tree": [
+    [
+     "4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05"
+    ]
+   ],
+   "nonce": 571,
+   "tries": 572,
+   "hash": "000010373a3de9b227c1a3241e1a501d77d908262c3d6e27c72858e7b70d8e19",
+   "header": "block 3 | prev 000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2 | time 2026-12-20 10:20 | root 4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05 | target 000 | nonce 571",
+   "first_tries": [
+    {
+     "nonce": 0,
+     "hash": "70b71053eaa99a190bb7ba1d9e9e20c3b9632105933a9bc18fede8353deaf32d"
+    },
+    {
+     "nonce": 1,
+     "hash": "70d19aae8e646c1187a894dd5a8326890c13a136c0c6b140e1e9805102e83ac8"
+    },
+    {
+     "nonce": 2,
+     "hash": "b284a9fe664401ef4559e2dacb2995b049b8eb310224ef9e4e9de3224bea0899"
+    },
+    {
+     "nonce": 3,
+     "hash": "4dc1fc7f3fae67fe10e2d6651681a240e9c68b16b213f920345230d6d241fc8a"
+    }
+   ]
+  },
+  "balances_after_genesis": {
+   "Riya": 1000,
+   "Arif": 0,
+   "Mina": 0,
+   "Tapan": 0
+  },
+  "order_b1": [
+   {
+    "tx": "Arif pays Mina 200",
+    "paid_by_earlier": "Riya pays Arif 500",
+    "balance_before": 500
+   },
+   {
+    "tx": "Mina pays Tapan 100",
+    "paid_by_earlier": "Arif pays Mina 200",
+    "balance_before": 200
+   },
+   {
+    "tx": "Tapan pays Riya 50",
+    "paid_by_earlier": "Mina pays Tapan 100",
+    "balance_before": 100
+   }
+  ],
+  "balances_after_b1": {
+   "Riya": 550,
+   "Arif": 300,
+   "Mina": 100,
+   "Tapan": 50
+  },
+  "balances_after_b2": {
+   "Riya": 570,
+   "Arif": 200,
+   "Mina": 80,
+   "Tapan": 150
+  },
+  "replay_b1": [
+   {
+    "tx": "new coins to Riya 1000",
+    "after": {
+     "Riya": 1000,
+     "Arif": 0,
+     "Mina": 0,
+     "Tapan": 0
+    }
+   },
+   {
+    "tx": "Riya pays Arif 500",
+    "after": {
+     "Riya": 500,
+     "Arif": 500,
+     "Mina": 0,
+     "Tapan": 0
+    }
+   },
+   {
+    "tx": "Arif pays Mina 200",
+    "after": {
+     "Riya": 500,
+     "Arif": 300,
+     "Mina": 200,
+     "Tapan": 0
+    }
+   },
+   {
+    "tx": "Mina pays Tapan 100",
+    "after": {
+     "Riya": 500,
+     "Arif": 300,
+     "Mina": 100,
+     "Tapan": 100
+    }
+   },
+   {
+    "tx": "Tapan pays Riya 50",
+    "after": {
+     "Riya": 550,
+     "Arif": 300,
+     "Mina": 100,
+     "Tapan": 50
+    }
+   }
+  ],
+  "fake": {
+   "tx": "Arif pays Tapan 300",
+   "sig": "3045022100cdc863a806ff6165118a38da6df5ae0abab3291410decdba8de0a9a3bab10ffe022049d7a69cb0ef2f7ac326c1cac963a24ad56cc1fe435077d639355de9325d8b9b",
+   "signed_by": "Tapan",
+   "checked_with": "Arif",
+   "ok": false,
+   "nonce": 646,
+   "hash": "00023e2ad7e6d612268cce6af1ab332f3091b2f1acc084695554e38b4a28d3d3",
+   "root": "91650058f2f009014d16f84f4a33bc56eab2e59cd29d18d846546010a6d71575",
+   "tries": 647,
+   "txs": [
+    "Riya pays Arif 500",
+    "Arif pays Tapan 300",
+    "Mina pays Tapan 100",
+    "Tapan pays Riya 50"
+   ],
+   "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+   "time": "2026-12-20 10:00",
+   "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root 91650058f2f009014d16f84f4a33bc56eab2e59cd29d18d846546010a6d71575 | target 000 | nonce 646"
+  },
+  "tamper": {
+   "txs": [
+    "Riya pays Arif 5000",
+    "Arif pays Mina 200",
+    "Mina pays Tapan 100",
+    "Tapan pays Riya 50"
+   ],
+   "root": "e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816",
+   "hash": "e62067a294af39de7db0122e1cc5914a3fb3073e10c235e4c39d7e0fe0f2f834",
+   "sig_ok": false,
+   "redo": [
+    {
+     "i": 1,
+     "nonce": 8544,
+     "tries": 8545,
+     "hash": "000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21",
+     "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+     "time": "2026-12-20 10:00",
+     "txs": [
+      "Riya pays Arif 5000",
+      "Arif pays Mina 200",
+      "Mina pays Tapan 100",
+      "Tapan pays Riya 50"
+     ],
+     "root": "e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816",
+     "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816 | target 000 | nonce 8544"
+    },
+    {
+     "i": 2,
+     "nonce": 850,
+     "tries": 851,
+     "hash": "00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9",
+     "prev": "000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21",
+     "time": "2026-12-20 10:10",
+     "txs": [
+      "Arif pays Tapan 100",
+      "Mina pays Riya 20"
+     ],
+     "root": "1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b",
+     "header": "block 2 | prev 000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21 | time 2026-12-20 10:10 | root 1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b | target 000 | nonce 850"
+    },
+    {
+     "i": 3,
+     "nonce": 6790,
+     "tries": 6791,
+     "hash": "0000cd9f83df74066b4778c07df6a1bf9d99eae8633cbbaf3751fb1652c72e14",
+     "prev": "00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9",
+     "time": "2026-12-20 10:20",
+     "txs": [
+      "Riya pays Mina 30"
+     ],
+     "root": "4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05",
+     "header": "block 3 | prev 00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9 | time 2026-12-20 10:20 | root 4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05 | target 000 | nonce 6790"
+    }
+   ],
+   "redo_total": 16187,
+   "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816 | target 000 | nonce 1619",
+   "nonce": 1619,
+   "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+   "time": "2026-12-20 10:00"
+  },
+  "facts": [
+   {
+    "fact": "Bitcoin's genesis block was mined on 3 January 2009 (by Satoshi Nakamoto, the pen-name)",
+    "source": "https://en.bitcoin.it/wiki/Genesis_block",
+    "read": "please check"
+   }
+  ],
+  "all_blocks": [
+   {
+    "label": "block 0 (genesis)",
+    "i": 0,
+    "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+    "time": "2026-12-20 09:50",
+    "txs": [
+     "new coins to Riya 1000"
+    ],
+    "root": "835541094c127e71a84fa35d282fa7a728939cd0b7e3b6b7ff5aa0e1a52a2295",
+    "nonce": 566,
+    "tries": 567,
+    "header": "block 0 | prev 0000000000000000000000000000000000000000000000000000000000000000 | time 2026-12-20 09:50 | root 835541094c127e71a84fa35d282fa7a728939cd0b7e3b6b7ff5aa0e1a52a2295 | target 000 | nonce 566",
+    "hash": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b"
+   },
+   {
+    "label": "block 1 (miner A, kept in the chain)",
+    "i": 1,
+    "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+    "time": "2026-12-20 10:00",
+    "txs": [
+     "Riya pays Arif 500",
+     "Arif pays Mina 200",
+     "Mina pays Tapan 100",
+     "Tapan pays Riya 50"
+    ],
+    "root": "0c34ea6081c1a08051ea4dff58522ae627882498025d5e9b7ae55eb370f67690",
+    "nonce": 1619,
+    "tries": 1620,
+    "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root 0c34ea6081c1a08051ea4dff58522ae627882498025d5e9b7ae55eb370f67690 | target 000 | nonce 1619",
+    "hash": "0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec"
+   },
+   {
+    "label": "block 1 (miner B, rival; loses the fork)",
+    "i": 1,
+    "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+    "time": "2026-12-20 10:00",
+    "txs": [
+     "Riya pays Arif 500",
+     "Riya pays Mina 30"
+    ],
+    "root": "e398deb66ec34f60193fcc3bcaa475d4656f2f1c682f4145e47f573af355a2df",
+    "nonce": 539,
+    "tries": 540,
+    "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root e398deb66ec34f60193fcc3bcaa475d4656f2f1c682f4145e47f573af355a2df | target 000 | nonce 539",
+    "hash": "000131dd9c48e0f8b40fc39dbacfd57449150510584171ff04b2ad3acecfafb7"
+   },
+   {
+    "label": "block 2 (on miner A's block 1)",
+    "i": 2,
+    "prev": "0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec",
+    "time": "2026-12-20 10:10",
+    "txs": [
+     "Arif pays Tapan 100",
+     "Mina pays Riya 20"
+    ],
+    "root": "1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b",
+    "nonce": 3190,
+    "tries": 3191,
+    "header": "block 2 | prev 0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec | time 2026-12-20 10:10 | root 1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b | target 000 | nonce 3190",
+    "hash": "000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2"
+   },
+   {
+    "label": "block 3 (honest chain grows)",
+    "i": 3,
+    "prev": "000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2",
+    "time": "2026-12-20 10:20",
+    "txs": [
+     "Riya pays Mina 30"
+    ],
+    "root": "4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05",
+    "nonce": 571,
+    "tries": 572,
+    "header": "block 3 | prev 000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2 | time 2026-12-20 10:20 | root 4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05 | target 000 | nonce 571",
+    "hash": "000010373a3de9b227c1a3241e1a501d77d908262c3d6e27c72858e7b70d8e19"
+   },
+   {
+    "label": "fake block 1 (cheat: Arif pays Tapan 300, signed by Tapan)",
+    "i": 1,
+    "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+    "time": "2026-12-20 10:00",
+    "txs": [
+     "Riya pays Arif 500",
+     "Arif pays Tapan 300",
+     "Mina pays Tapan 100",
+     "Tapan pays Riya 50"
+    ],
+    "root": "91650058f2f009014d16f84f4a33bc56eab2e59cd29d18d846546010a6d71575",
+    "nonce": 646,
+    "tries": 647,
+    "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root 91650058f2f009014d16f84f4a33bc56eab2e59cd29d18d846546010a6d71575 | target 000 | nonce 646",
+    "hash": "00023e2ad7e6d612268cce6af1ab332f3091b2f1acc084695554e38b4a28d3d3"
+   },
+   {
+    "label": "tampered block 1 (500 -> 5000, old nonce kept; NOT valid)",
+    "i": 1,
+    "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+    "time": "2026-12-20 10:00",
+    "txs": [
+     "Riya pays Arif 5000",
+     "Arif pays Mina 200",
+     "Mina pays Tapan 100",
+     "Tapan pays Riya 50"
+    ],
+    "root": "e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816",
+    "nonce": 1619,
+    "tries": null,
+    "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816 | target 000 | nonce 1619",
+    "hash": "e62067a294af39de7db0122e1cc5914a3fb3073e10c235e4c39d7e0fe0f2f834"
+   },
+   {
+    "label": "redo block 1 (tampered payments, mined again)",
+    "i": 1,
+    "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+    "time": "2026-12-20 10:00",
+    "txs": [
+     "Riya pays Arif 5000",
+     "Arif pays Mina 200",
+     "Mina pays Tapan 100",
+     "Tapan pays Riya 50"
+    ],
+    "root": "e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816",
+    "nonce": 8544,
+    "tries": 8545,
+    "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816 | target 000 | nonce 8544",
+    "hash": "000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21"
+   },
+   {
+    "label": "redo block 2 (on the redone block 1)",
+    "i": 2,
+    "prev": "000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21",
+    "time": "2026-12-20 10:10",
+    "txs": [
+     "Arif pays Tapan 100",
+     "Mina pays Riya 20"
+    ],
+    "root": "1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b",
+    "nonce": 850,
+    "tries": 851,
+    "header": "block 2 | prev 000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21 | time 2026-12-20 10:10 | root 1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b | target 000 | nonce 850",
+    "hash": "00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9"
+   },
+   {
+    "label": "redo block 3 (on the redone block 2)",
+    "i": 3,
+    "prev": "00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9",
+    "time": "2026-12-20 10:20",
+    "txs": [
+     "Riya pays Mina 30"
+    ],
+    "root": "4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05",
+    "nonce": 6790,
+    "tries": 6791,
+    "header": "block 3 | prev 00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9 | time 2026-12-20 10:20 | root 4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05 | target 000 | nonce 6790",
+    "hash": "0000cd9f83df74066b4778c07df6a1bf9d99eae8633cbbaf3751fb1652c72e14"
+   }
+  ]
+ },
+ "toy_chain": {
+  "target": "000",
+  "format": "block i | prev <64 hex> | time <time> | root <64 hex> | target 000 | nonce n",
+  "note": "Teaching example: Riya pays Arif 500 rupees for fish at the Chinsurah market (made-up names). Same chain as the animation 1-02b-how-a-blockchain-works.",
+  "blocks": [
+   {
+    "i": 0,
+    "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+    "time": "2026-12-20 09:50",
+    "txs": [
+     "new coins to Riya 1000"
+    ],
+    "root": "835541094c127e71a84fa35d282fa7a728939cd0b7e3b6b7ff5aa0e1a52a2295",
+    "nonce": 566,
+    "tries": 567,
+    "hash": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+    "text": "block 0 | prev 0000000000000000000000000000000000000000000000000000000000000000 | time 2026-12-20 09:50 | root 835541094c127e71a84fa35d282fa7a728939cd0b7e3b6b7ff5aa0e1a52a2295 | target 000 | nonce 566",
+    "head": "block 0 | prev 0000000000000000000000000000000000000000000000000000000000000000 | time 2026-12-20 09:50 | root 835541094c127e71a84fa35d282fa7a728939cd0b7e3b6b7ff5aa0e1a52a2295 | target 000",
+    "tx": "new coins to Riya 1000"
+   },
+   {
+    "i": 1,
+    "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+    "time": "2026-12-20 10:00",
+    "txs": [
+     "Riya pays Arif 500",
+     "Arif pays Mina 200",
+     "Mina pays Tapan 100",
+     "Tapan pays Riya 50"
+    ],
+    "root": "0c34ea6081c1a08051ea4dff58522ae627882498025d5e9b7ae55eb370f67690",
+    "nonce": 1619,
+    "tries": 1620,
+    "hash": "0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec",
+    "text": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root 0c34ea6081c1a08051ea4dff58522ae627882498025d5e9b7ae55eb370f67690 | target 000 | nonce 1619",
+    "head": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root 0c34ea6081c1a08051ea4dff58522ae627882498025d5e9b7ae55eb370f67690 | target 000",
+    "tx": "4 payments"
+   },
+   {
+    "i": 2,
+    "prev": "0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec",
+    "time": "2026-12-20 10:10",
+    "txs": [
+     "Arif pays Tapan 100",
+     "Mina pays Riya 20"
+    ],
+    "root": "1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b",
+    "nonce": 3190,
+    "tries": 3191,
+    "hash": "000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2",
+    "text": "block 2 | prev 0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec | time 2026-12-20 10:10 | root 1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b | target 000 | nonce 3190",
+    "head": "block 2 | prev 0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec | time 2026-12-20 10:10 | root 1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b | target 000",
+    "tx": "2 payments"
+   },
+   {
+    "i": 3,
+    "prev": "000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2",
+    "time": "2026-12-20 10:20",
+    "txs": [
+     "Riya pays Mina 30"
+    ],
+    "root": "4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05",
+    "nonce": 571,
+    "tries": 572,
+    "hash": "000010373a3de9b227c1a3241e1a501d77d908262c3d6e27c72858e7b70d8e19",
+    "text": "block 3 | prev 000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2 | time 2026-12-20 10:20 | root 4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05 | target 000 | nonce 571",
+    "head": "block 3 | prev 000f6a0b7085372a455d640c03db78ee605af45ac17994f25f14abaa3b4bc0d2 | time 2026-12-20 10:20 | root 4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05 | target 000",
+    "tx": "Riya pays Mina 30"
+   }
+  ],
+  "balances": {
+   "Riya": 540,
+   "Arif": 200,
+   "Mina": 110,
+   "Tapan": 150
+  }
+ },
+ "tamper": {
+  "block": 1,
+  "text": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816 | target 000 | nonce 1619",
+  "root": "e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816",
+  "hash": "e62067a294af39de7db0122e1cc5914a3fb3073e10c235e4c39d7e0fe0f2f834",
+  "sig_ok": false,
+  "redo": [
+   {
+    "i": 1,
+    "nonce": 8544,
+    "tries": 8545,
+    "hash": "000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21",
+    "prev": "00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b",
+    "time": "2026-12-20 10:00",
+    "txs": [
+     "Riya pays Arif 5000",
+     "Arif pays Mina 200",
+     "Mina pays Tapan 100",
+     "Tapan pays Riya 50"
+    ],
+    "root": "e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816",
+    "header": "block 1 | prev 00072000202667ae39383de5c7d571774210972062a28a3e81ded72b12e59e4b | time 2026-12-20 10:00 | root e4c52522fb6bae3a4fdb72afadf81fa4772f0494616dc6e263a5031c11d8f816 | target 000 | nonce 8544"
+   },
+   {
+    "i": 2,
+    "nonce": 850,
+    "tries": 851,
+    "hash": "00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9",
+    "prev": "000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21",
+    "time": "2026-12-20 10:10",
+    "txs": [
+     "Arif pays Tapan 100",
+     "Mina pays Riya 20"
+    ],
+    "root": "1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b",
+    "header": "block 2 | prev 000dd6ac2e6cb91f36df090699c3e6e2028ae538ef2ff616e288189870fa6a21 | time 2026-12-20 10:10 | root 1d498a447fe8fa739ede2cf2247ab5d769fbc96277ffd12a0ad534cb9c064e9b | target 000 | nonce 850"
+   },
+   {
+    "i": 3,
+    "nonce": 6790,
+    "tries": 6791,
+    "hash": "0000cd9f83df74066b4778c07df6a1bf9d99eae8633cbbaf3751fb1652c72e14",
+    "prev": "00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9",
+    "time": "2026-12-20 10:20",
+    "txs": [
+     "Riya pays Mina 30"
+    ],
+    "root": "4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05",
+    "header": "block 3 | prev 00099792e76c4bcb32a957434759ebd8375b811fddf1e4874bea831f4fdf9aa9 | time 2026-12-20 10:20 | root 4f29b78bd3041dc2dc6e1a401a3bbbdbfbde43913fb3d2355206d392d229cc05 | target 000 | nonce 6790"
+   }
+  ],
+  "redo_tries": 16187
+ },
+ "ladder": [
+  {
+   "zeros": 1,
+   "nonce": 13,
+   "tries": 14,
+   "hash": "09bbd69952ffcc0c1d22c16c861184acb69aac7a162df47f1c86184f67a75aba",
+   "expected": 16
+  },
+  {
+   "zeros": 2,
+   "nonce": 95,
+   "tries": 96,
+   "hash": "0037bf87f4ad25445ecba9679a5387493ffdc5ff5e59362bc1f8e473fbd8e935",
+   "expected": 256
+  },
+  {
+   "zeros": 3,
+   "nonce": 1619,
+   "tries": 1620,
+   "hash": "0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec",
+   "expected": 4096
+  },
+  {
+   "zeros": 4,
+   "nonce": 1619,
+   "tries": 1620,
+   "hash": "0000f7db9ee08c1e7f2d522b1679aa39b6ad22942d51fc2063ade1acab1ae7ec",
+   "expected": 65536
+  },
+  {
+   "zeros": 5,
+   "nonce": 3373813,
+   "tries": 3373814,
+   "hash": "00000a83a827792a8f1bf8e8f938ac9181572b4205a0dc02e74e56d832760ca3",
+   "expected": 1048576
+  }
+ ],
+ "tries2": [
+  {
+   "nonce": 0,
+   "hash": "2ba5826271ee7c0c4114fc425956d5b1774ebe12f4efedceac606d5555c09b80"
+  },
+  {
+   "nonce": 1,
+   "hash": "c17445b9bee7090b1c0b49690d8e3cf096759803cb0d6a43d89814dea236bec9"
+  },
+  {
+   "nonce": 2,
+   "hash": "99d6abadc9deaf05f7d744a4a2a3dd49198708911d62748729c5ab0363461f39"
+  }
+ ],
+ "addresses": {
+  "Riya": "87ba8517aa",
+  "Arif": "90397b66be",
+  "Mina": "1c652e5f29",
+  "Tapan": "128f16f908"
+ },
+ "marksheet": {
+  "real": "SKF | Roll 23 | Blockchain GE 5B-05 | Marks 68",
+  "fake": "SKF | Roll 23 | Blockchain GE 5B-05 | Marks 88",
+  "h_real": "d93a8dc5080c5cbffbe3f52fed767b992eb472ac70439cb97071f179a8abadfd",
+  "h_fake": "2e61c0f4c171f641fc891fd550b08d61763c048d4b91a992b62190c3174e5560"
+ },
+ "avalanche": {
+  "a": "Riya pays Arif 500",
+  "b": "riya pays Arif 500",
+  "c": "Riya pays Arif 5000",
+  "ha": "0d6c2ab5562d123438fa943b2a4bdfa188756f8756420e1471b71d94fcd2b82c",
+  "hb": "2f202b6ebbbf2aa02e54fcb4261fe078d4d7dd008d42b3a49741f0cf09c51d3b",
+  "hc": "1c1976c95e7e02e82d424348153d3da6f953f520d97ff7e7891b85f07d774455",
+  "bits_ab": 129,
+  "bits_ac": 133,
+  "same_ab": 5,
+  "same_ac": 3,
+  "short": "0604cd3138feed202ef293e062da2f4720f77a05d25ee036a7a01c9cfcdd1f0a",
+  "long_in": "Riya pays Arif 500 for fish at the Chinsurah market on Sunday morning",
+  "long": "7378d03f680ee5d9492fe056e784d276f3849014c61ae7112317788453cedcd3"
+ },
+ "pos": {
+  "stakes": {
+   "Validator A": 50,
+   "Validator B": 30,
+   "Validator C": 20
+  },
+  "picks": {
+   "Validator A": 508,
+   "Validator B": 302,
+   "Validator C": 190
+  },
+  "rounds": 1000,
+  "seed": 0
+ },
+ "vote": {
+  "n": 4,
+  "f": 1,
+  "need": 3
+ },
+ "tax": {
+  "buy": 20000,
+  "sell": 30000,
+  "gain": 10000,
+  "tax": 3000,
+  "tds": 300,
+  "loss_other": 4000
+ },
+ "ganga": {
+  "weavers": 40,
+  "bags_each": 10,
+  "fields": 5,
+  "parties": [
+   "Co-op",
+   "Exporter (Kolkata)",
+   "Shop A (abroad)",
+   "Shop B (abroad)"
+  ],
+  "weeks": 8,
+  "signoffs": 2,
+  "old_books": [
+   "weaver register (paper)",
+   "co-op accounts (Tally)",
+   "exporter's spreadsheet"
+  ],
+  "bags_batch": 400,
+  "entries_batch": 2000,
+  "bags_pilot": 3200,
+  "typed": 400,
+  "counted": 380
+ },
+ "py1": {
+  "code": "from collections import Counter\n# one shared notebook page, kept by three people\npage = [\"new coins to Riya 1000\", \"Riya pays Arif 500\"]\ncopies = {\"Riya\": list(page), \"Arif\": list(page), \"Mina\": list(page)}\ncopies[\"Mina\"][1] = \"Riya pays Arif 5000\"   # one copy secretly edited\n# the copies vote: the version most people hold wins\nvotes = Counter(tuple(c) for c in copies.values())\nagreed, n = votes.most_common(1)[0]\nfor name, c in copies.items():\n    print(name, \"agrees\" if tuple(c) == agreed else \"edited -> caught\")\nprint(\"Accepted:\", agreed[1], f\"({n} of 3 copies)\")",
+  "out": "Riya agrees\nArif agrees\nMina edited -> caught\nAccepted: Riya pays Arif 500 (2 of 3 copies)"
+ },
+ "py2": {
+  "code": "import hashlib\ndef sha(text): return hashlib.sha256(text.encode()).hexdigest()\ndef root(pays):                         # Merkle root: 4 fingerprints -> 2 -> 1\n    h = [sha(p) for p in pays]\n    while len(h) > 1: h = [sha(h[k] + h[k + 1]) for k in range(0, len(h), 2)]\n    return h[0]\nchain = [(\"2026-12-20 09:50\", [\"new coins to Riya 1000\"]),\n         (\"2026-12-20 10:00\", [\"Riya pays Arif 500\", \"Arif pays Mina 200\",\n                               \"Mina pays Tapan 100\", \"Tapan pays Riya 50\"])]\nprev = \"0\" * 64                         # block 0 (genesis) has no parent\nfor i, (time, pays) in enumerate(chain):\n    head, n = f\"block {i} | prev {prev} | time {time} | root {root(pays)}\", 0\n    while not sha(f\"{head} | target 000 | nonce {n}\").startswith(\"000\"): n += 1\n    prev = sha(f\"{head} | target 000 | nonce {n}\")      # the next block points here\n    print(f\"block {i}: nonce {n:>4} ({n + 1:>4} tries)  hash {prev[:16]}...\")",
+  "out": "block 0: nonce  566 ( 567 tries)  hash 00072000202667ae...\nblock 1: nonce 1619 (1620 tries)  hash 0000f7db9ee08c1e..."
+ },
+ "py3": {
+  "code": "import hashlib\ndef sha(text): return hashlib.sha256(text.encode()).hexdigest()\na = sha(\"Riya pays Arif 500\")\nb = sha(\"riya pays Arif 500\")          # one letter changed: R -> r\nprint(\"R:\", a[:32] + \"...\")\nprint(\"r:\", b[:32] + \"...\")\nsame = sum(x == y for x, y in zip(a, b))\nchanged = bin(int(a, 16) ^ int(b, 16)).count(\"1\")\nprint(\"hex letters still equal:\", same, \"of 64\")\nprint(\"bits changed:\", changed, \"of 256\")",
+  "out": "R: 0d6c2ab5562d123438fa943b2a4bdfa1...\nr: 2f202b6ebbbf2aa02e54fcb4261fe078...\nhex letters still equal: 5 of 64\nbits changed: 129 of 256"
+ },
+ "py4": {
+  "code": "import hashlib\ndef sha(text): return hashlib.sha256(text.encode()).hexdigest()\nrecord = \"Ganga Jute batch 17: 400 bags\"   # typed at the co-op\nstamp = sha(record)                        # fingerprint kept on the chain\n# months later the shop abroad checks the record\nsame = sha(record) == stamp\nprint(\"Chain check:\", \"record unchanged\" if same else \"record edited\")\ncounted = 380                              # bags actually in the truck\nprint(\"Record says 400, truck has\", counted)\nprint(\"Chain is right about the record; the record is wrong by\", 400 - counted)",
+  "out": "Chain check: record unchanged\nRecord says 400, truck has 380\nChain is right about the record; the record is wrong by 20"
+ }
+}
